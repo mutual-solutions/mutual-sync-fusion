@@ -2,20 +2,20 @@
 
 **Technical standard · version 0.1 · 31 December 2026 · [mutual](https://mutual.solutions)**
 
-> This is a first version, and it will change. Please report corrections and comments as issues in the public repository. The standard is published by mutual, which itself makes recording devices.
-> © 2026 mutual. This text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): it may be copied, translated and changed if mutual is named, the licence is linked, and changes are indicated. The accompanying programs are under the MIT licence.
+> This is a first version, and it will change. Please report corrections and comments as issues in the [public repository](https://github.com/mutual-solutions/mutual-sync-fusion). The standard is published by mutual, which itself makes recording devices.
+> © 2026 [mutual.solutions](https://mutual.solutions). This text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): it may be copied, translated and changed if mutual.solutions is named, the licence is linked, and changes are indicated. The accompanying programs are under the MIT licence.
 
 ## Abstract
 
-Robots can learn from recordings of people at work, captured by several body-worn devices with independent clocks. When these clocks drift apart, the images and the hand motion no longer match. When the calibration of a camera is wrong, the depth and motion estimated from its images are wrong too. A model trained on such recordings performs worse.
+Robots can learn from recordings of people at work, captured by several body-worn devices with independent clocks. When these clocks drift apart, the images and the hand motion no longer match. When the calibration of a camera is wrong, the depth and motion estimated from its images are wrong too. A model trained on such recordings can perform worse.
 
 We specify two complementary standards for such recordings. mutual Sync assigns each image and sensor reading a time on a shared timeline with a guaranteed bound on its error, and marks a reading as `unknown` when no bound can be guaranteed. mutual Fusion stores all streams of a session in one open file, together with the calibration of every camera. The file shows which readings are missing and how the data were changed before they were stored, and its content can be encrypted for its owner.
 
-We tested the rules in a simulation in which a robot hand learns to pick a block from a moving belt. The recordings come from a camera and a sensor on the hand. With perfect recordings, the mean success rate was 99%. When the two clocks were 20 ms apart, it was 47%, even with 2,000 recordings. With the timing corrected by the rule of the standard, 20 recordings gave 93%. Seven other faults, such as lost readings or a wrong calibration, also lowered the success rate. With the corresponding rule applied, it was again 99% or 100%. In a second setup, in which the camera also reported the hand position, most losses were smaller. The arithmetic behind the time bound is proved in [Lean 4](https://lean-lang.org). We will continue to improve the standard with tests on real devices and further simulations.
+We tested some of the rules in a simulation in which a robot hand learns to pick a block from a moving belt. The recordings come from a camera and a sensor on the hand. With perfect recordings, the mean success rate was 99%. When the two clocks were 20 ms apart, it was 47%, even with 2,000 recordings. With the timing corrected by the rule of the standard, 20 recordings gave 93%. Seven other faults, such as lost readings or a wrong calibration, also lowered the success rate. With the corresponding rule applied, it was again 99% or 100%. In a second setup, in which the camera also reported the hand position, most losses were smaller. The arithmetic behind the time bound is proved in [Lean 4](https://lean-lang.org). We will continue to improve the standard with tests on real devices and further simulations.
 
 ## 1. Introduction
 
-A robot can learn a manipulation task from recordings of people performing it. Typically, a head-mounted camera films the scene while sensors on the hands measure motion. Before training, these recordings have to be combined so that each image is paired with the motion of the same instant. If images and motion do not match, the trained model performs worse.
+A robot can learn a manipulation task from recordings of people performing it. Typically, a head-mounted camera films the scene while sensors on the hands measure motion. Before training, these recordings have to be combined so that each image is paired with the motion of the same instant. If images and motion do not match, the trained model can perform worse.
 
 *Time.* Each device has its own clock. A clock may run 20 parts per million fast or slow, so two ordinary clocks set to the same time can differ by 20 ms after about eight minutes. An image that is timestamped only on arrival at the program is late in every recording. In 20 ms, a block on a belt moving at 1 m/s travels 2 cm, and in our simulated task the gripper misses the block if it closes more than 1 cm from its centre.
 

@@ -206,7 +206,7 @@ Take the recordings of a session with at least two devices, or of one device if 
 
 1. Check the hashes. If the files are encrypted, decrypt each one and store the result beside its encrypted file.
 2. Create the session file. For a recording in the [starter layout](layouts.md#the-starter-layout-for-the-recording-of-a-device), `python3 tools/kit.py check RECORDINGS --out session.mcap` does this and the comparisons that follow.
-3. Open the file with a free MCAP reader and list the streams, for example with the tool of the MCAP project: `mcap info session.mcap`.
+3. Open the file with a free MCAP reader and list the streams, for example with the tool of the MCAP project: `mcap info session.mcap`. The command `mcap doctor session.mcap` checks the structure of the file. It prints a warning about the profile name, which is expected: `mutual_fusion` is not one of the two profiles that the MCAP project lists, and the format allows other names.
 4. Compute the leader time, gap and mark of every row again from the logs of exchanges. They match the values in the rows.
 
 Some rows are `unknown` regardless of what the logs say: those of a stream with the label `arrival` or `packet` ([S3](time.md#s3-every-stream-names-its-instant)), those without an own figure ([S6](time.md#s6-filled-in-times-are-marked)), and all rows of a run that shows a sign of a fault ([S21](time.md#s21-signs-of-a-fault)). If the leader's clock shows such a sign, this applies to every row of the session.

@@ -237,11 +237,11 @@ def overview() -> Figure:
     f.path(f"M46 {y + 28}v-6a8 8 0 0 1 16 0v6", AQUA, 2.4)
     f.rect(41, y + 27, 26, 18, AQUA, r=3)
     f.text(82, y + 25, "The lock: encryption, from the device to the owner of the recordings", 13.5, bold=True)
-    f.text(82, y + 44, "A lost or copied card cannot be read without the owner's private key", 13, GREY)
+    f.text(82, y + 44, "The recordings on a lost or copied card stay encrypted", 13, GREY)
     tag(f, 548, y + 24, "mutual Sync", BLUE, BLUE_PALE)
-    f.text(638, y + 24, "the messages and the timeline", 13)
+    f.text(646, y + 24, "the messages and the timeline", 13)
     tag(f, 548, y + 50, "mutual Fusion", AQUA, AQUA_PALE)
-    f.text(650, y + 50, "the file, and the lock", 13)
+    f.text(656, y + 50, "the file, and the lock", 13)
     return f
 
 

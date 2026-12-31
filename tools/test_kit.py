@@ -419,7 +419,7 @@ def main() -> int:
             report(code == 0 and words in " ".join(text.split()), f"{what}: nothing is broken, and the card says what it sees", text)
             shutil.rmtree(copy.folder)
         for n, (what, change, good) in enumerate((
-                ("a sensor stops for a while, and `seq` does not count the missing readings", silence, lambda t: "look F5 Lost rows can be detected head/motion: 2010.042 ms passed between seq 999 and 1000. In all, "
+                ("a sensor stops for a while, and `seq` does not count the missing readings", silence, lambda t: "look F5 Lost rows head/motion: 2010.042 ms passed between seq 999 and 1000. In all, "
                  "about 200 readings are missing, and nothing counts them" in says(t, 3, "head", "F5") and "nothing was lost" not in says(t, 3, "head", "F5")),
                 ("rows are stamped late, all at once", lambda c: silence(c, burst=True), lambda t: "look S4 head/motion: rows come every 10.000 ms, and once" in says(t, 1, "head", "S4")
                  and says(t, 3, "head", "F5").startswith("ok F5") and "nothing was lost" in says(t, 3, "head", "F5")),
@@ -466,7 +466,7 @@ def main() -> int:
 
         copy = Copy(work, 96)
         for place in (copy.folder, copy.path("head", "")):
-            for name in (".MUTUAL_SYNC_Store", "._motion.jsonl"):
+            for name in (".DS_Store", "._motion.jsonl"):
                 with open(os.path.join(place, name), "wb") as fh:
                     fh.write(b"left by a computer")
         code, text = run("check", copy.folder)
