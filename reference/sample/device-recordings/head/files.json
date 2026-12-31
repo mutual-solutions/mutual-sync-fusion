@@ -1,0 +1,36 @@
+{
+  "session": "9e0ccfbc847e2e1f60fb28f66932bd9e",
+  "device": "head",
+  "files": [
+    {
+      "name": "calibration.json",
+      "bytes": 3435,
+      "sha256": "619be46e579b6dde0f2fc05745ff10d59a6640a9a1244a13e4c91271ab205ac3"
+    },
+    {
+      "name": "image_left.jsonl",
+      "bytes": 52090,
+      "sha256": "69c8e60539c98f3ebc375f3e47f6bc6cb593b230c1def0363b060782e8ea6704"
+    },
+    {
+      "name": "image_right.jsonl",
+      "bytes": 52090,
+      "sha256": "69c8e60539c98f3ebc375f3e47f6bc6cb593b230c1def0363b060782e8ea6704"
+    },
+    {
+      "name": "motion.jsonl",
+      "bytes": 315812,
+      "sha256": "650aa9c124a480158b14304123d1ea002e6d1d7ff755b15319c35823acf747c0"
+    },
+    {
+      "name": "recording.json",
+      "bytes": 1423,
+      "sha256": "a6d431db1203a65e62243c338e51c412d18990da3fe772351d4bc9f852fa0177"
+    },
+    {
+      "name": "sync.jsonl",
+      "bytes": 3554,
+      "sha256": "1ebe8b7b44484f2093821e91d66ea25b9c48dfae38cf6064fdf39ced4ac5580d"
+    }
+  ]
+}

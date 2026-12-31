@@ -1,0 +1,43 @@
+{
+  "layout": "example-device-recording/1",
+  "session": "9e0ccfbc847e2e1f60fb28f66932bd9e",
+  "device": {
+    "id": "hand_left",
+    "role": "follower",
+    "maker": "Example Maker",
+    "model": "Example Glove",
+    "serial": "EX-004567",
+    "software": "0.9.2",
+    "clock_ppm": 50,
+    "clock_step_ns": 1
+  },
+  "streams": [
+    {
+      "name": "hand_left/image",
+      "file": "image.jsonl",
+      "kind": "image",
+      "instant": "trigger",
+      "trigger_to_exposure_ns": null,
+      "exposure_exact": false,
+      "own_ns": 80000,
+      "line_ns": 0,
+      "rate_hz": 30,
+      "encoding": null,
+      "changes": []
+    },
+    {
+      "name": "hand_left/motion",
+      "file": "motion.jsonl",
+      "kind": "motion",
+      "instant": "sample",
+      "own_ns": 30000,
+      "rate_hz": 100,
+      "changes": []
+    },
+    {
+      "name": "hand_left/sync",
+      "file": "sync.jsonl",
+      "kind": "sync"
+    }
+  ]
+}

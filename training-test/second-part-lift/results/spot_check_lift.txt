@@ -1,0 +1,16 @@
+way 0, aligned, 0 ms, seed 0, run 0: stored 50 of 50 solved, error 0.161047; again 50 of 50, error 0.161047: the same
+way 2, random, 10 ms, seed 0, run 0: stored 49 of 50 solved, error 0.161966; again 49 of 50, error 0.161966: the same
+way 2, fixed_neg, 20 ms, seed 1, run 0: stored 46 of 50 solved, error 0.153368; again 46 of 50, error 0.153368: the same
+way 2, fixed, 50 ms, seed 2, run 0: stored 48 of 50 solved, error 0.184544; again 48 of 50, error 0.184544: the same
+way 2, corrected, 100 ms, seed 3, run 0: stored 48 of 50 solved, error 0.157767; again 48 of 50, error 0.157767: the same
+way 2, corrected, 5 ms, seed 4, run 0: stored 47 of 50 solved, error 0.160048; again 47 of 50, error 0.160048: the same
+way 1, random, 10 ms, seed 5, run 0: stored 48 of 50 solved, error 0.158839; again 48 of 50, error 0.158839: the same
+way 1, fixed_neg, 20 ms, seed 6, run 0: stored 47 of 50 solved, error 0.158135; again 47 of 50, error 0.158135: the same
+way 1, fixed, 50 ms, seed 7, run 0: stored 44 of 50 solved, error 0.162093; again 44 of 50, error 0.162093: the same
+way 1, corrected, 100 ms, seed 8, run 0: stored 49 of 50 solved, error 0.159025; again 49 of 50, error 0.159025: the same
+way 1, corrected, 5 ms, seed 9, run 0: stored 46 of 50 solved, error 0.160349; again 46 of 50, error 0.160349: the same
+way 2, random, 20 ms, seed 9, run 0: stored 46 of 50 solved, error 0.163578; again 46 of 50, error 0.163578: the same
+way 1, fixed_neg, 100 ms, seed 1, run 1: stored 12 of 50 solved, error 0.204043; again 12 of 50, error 0.204043: the same
+way 2, fixed_neg, 100 ms, seed 2, run 1: stored 19 of 50 solved, error 0.182103; again 19 of 50, error 0.182103: the same
+way 1, fixed_neg, 50 ms, seed 4, run 1: stored 43 of 50 solved, error 0.162200; again 43 of 50, error 0.162200: the same
+15 of 535 models made again; 15 give the same numbers, 0 differ; 15 are equal to the last digit

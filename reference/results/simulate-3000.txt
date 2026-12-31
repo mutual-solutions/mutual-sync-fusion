@@ -1,0 +1,17 @@
+All conditions hold
+  sessions 3000, rows 1200000, marked inside 957715
+  promise broken in 0 rows, unknown in 0 rows
+  smallest margin between error and gap: 51726 ns
+  drift rule (the two figures + 2, then + 2 units): violated in 0 of 1200000 pairs
+  a weaker rule (the two figures, then + 1 unit): violated in 69189 of 1200000 pairs
+A2 violated: send stamps read after the message has left
+  sessions 1000, rows 400000, marked inside 318013
+  promise broken in 129637 rows, unknown in 1829 rows
+A3 violated: clocks drift faster than their stated figures
+  sessions 1000, rows 400000, marked inside 23204
+  promise broken in 16261 rows, unknown in 370979 rows
+A4 violated: stamps of two different exchanges mixed
+  sessions 1000, rows 400000, marked inside 934
+  promise broken in 0 rows, unknown in 398800 rows
+RESULT: as expected
+exit=0

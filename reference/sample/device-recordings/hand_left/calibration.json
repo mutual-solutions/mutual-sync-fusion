@@ -1,0 +1,81 @@
+{
+  "device": "hand_left",
+  "serial": "EX-004567",
+  "date": "2026-11-30",
+  "method": "Taken from the drawings. This unit was not measured.",
+  "values": [
+    {
+      "stream": "hand_left/image",
+      "what": "image_size",
+      "value": [
+        1280,
+        800
+      ],
+      "unit": "px",
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/image",
+      "what": "focal_length",
+      "value": [
+        402.0,
+        402.0
+      ],
+      "unit": "px",
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/image",
+      "what": "principal_point",
+      "value": [
+        639.5,
+        399.5
+      ],
+      "unit": "px",
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/image",
+      "what": "distortion_model",
+      "value": "kannala_brandt",
+      "unit": null,
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/image",
+      "what": "distortion",
+      "value": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unit": null,
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/motion",
+      "relative_to": "hand_left/image",
+      "what": "translation",
+      "value": [
+        0.012,
+        0.0,
+        -0.004
+      ],
+      "unit": "m",
+      "source": "design"
+    },
+    {
+      "stream": "hand_left/motion",
+      "relative_to": "hand_left/image",
+      "what": "rotation",
+      "value": [
+        0.0,
+        0.0,
+        1.5708
+      ],
+      "unit": "rad",
+      "source": "design"
+    }
+  ]
+}

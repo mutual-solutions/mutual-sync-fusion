@@ -1,0 +1,12 @@
+{
+ "lift": {
+  "nets": 5,
+  "steps": 3000,
+  "hidden": 128,
+  "batch": 256,
+  "lr0": 0.001,
+  "lr1": 1e-05,
+  "wd": 0.01,
+  "scaling": "group"
+ }
+}

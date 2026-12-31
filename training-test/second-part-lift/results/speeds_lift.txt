@@ -1,0 +1,16 @@
+task lift: 200 demonstrations, 9666 rows of 50 ms, 241650 instants of 2 ms
+hand speed, m/s: half of the time below 0.131; 90 % of the time below 0.234; 99 % below 0.271; fastest 0.462
+hand travel from one row of the file to the next (50 ms), mm: half below 6.4; 90 % below 11.5; largest 15.8
+hand speed in the 200 ms before the gripper is told to close, m/s: half of the demonstrations below 0.089; 90 % below 0.127
+object speed from row to row, m/s: half of the rows below 0.0000; 90 % below 0.187; 99 % below 0.248; fastest 0.282
+steps between two rows of the file in which the object moves faster than 1 cm/s: 2479 of 9466 = 26.2 %
+the same without the first five steps of each demonstration: 1879 of 8466 = 22.2 %
+the object's height falls in the first step of a demonstration by, mm: least 12.10, most 12.10
+a timing error of   5 ms is a hand travel of 0.7 mm at the usual speed, 1.2 mm at the 90 % speed, 2.3 mm at the fastest
+a timing error of  10 ms is a hand travel of 1.3 mm at the usual speed, 2.3 mm at the 90 % speed, 4.6 mm at the fastest
+a timing error of  20 ms is a hand travel of 2.6 mm at the usual speed, 4.7 mm at the 90 % speed, 9.2 mm at the fastest
+a timing error of  50 ms is a hand travel of 6.6 mm at the usual speed, 11.7 mm at the 90 % speed, 23.1 mm at the fastest
+a timing error of 100 ms is a hand travel of 13.1 mm at the usual speed, 23.4 mm at the 90 % speed, 46.2 mm at the fastest
+the object at the start: in every demonstration it is slower than 1 cm/s from row 4 on (200 ms)
+from that row until it next moves faster than 1 cm/s it moves by, mm: half of the demonstrations below 0.5; most 1.6
+when it next moves faster, the gripper is this far from it, mm: half of the demonstrations below 10.5; 90 % below 18.1; most 35.0

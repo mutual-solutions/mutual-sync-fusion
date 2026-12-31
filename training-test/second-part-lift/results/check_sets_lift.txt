@@ -1,0 +1,41 @@
+1. at the row instants the 2 ms streams equal the file's rows (largest difference 0.0e+00): pass
+   bend of robot0_eef_pos: half of the rows below 2.2e-16, 99 % below 6.5e-06, largest 5.8e-05
+   bend of robot0_eef_quat: half of the rows below 1.9e-16, 99 % below 5.1e-06, largest 5.8e-05
+   bend of robot0_gripper_qpos: half of the rows below 0.0e+00, 99 % below 1.2e-05, largest 2.1e-04
+   bend of object: half of the rows below 4.4e-16, 99 % below 4.6e-04, largest 1.5e-02
+   hand's move in the 2 ms that cross into the next row, mm: not bent, largest 0.923; bent, largest 0.923; any other 2 ms, largest 0.914
+2. after bending no 2 ms move of the hand at a row border is larger than the largest elsewhere: pass
+3. all 41 sets have the same rows (9466) and the same actions: pass
+4. the aligned set equals the file's rows (largest difference 1.0e-15): pass
+5. the actions equal the file's actions, last row of each demonstration left out: pass
+6. way 1, +50 ms: the shifted readings are the file's rows 1 earlier (largest difference 1.0e-15): pass
+6. way 2, +50 ms: the shifted readings are the file's rows 1 earlier (largest difference 1.0e-15): pass
+6. way 1, -50 ms: the shifted readings are the file's rows 1 later (largest difference 1.0e-15): pass
+6. way 2, -50 ms: the shifted readings are the file's rows 1 later (largest difference 1.0e-15): pass
+6. way 1, +100 ms: the shifted readings are the file's rows 2 earlier (largest difference 1.0e-15): pass
+6. way 2, +100 ms: the shifted readings are the file's rows 2 earlier (largest difference 1.0e-15): pass
+6. way 1, -100 ms: the shifted readings are the file's rows 2 later (largest difference 1.0e-15): pass
+6. way 2, -100 ms: the shifted readings are the file's rows 2 later (largest difference 1.0e-15): pass
+7. way 1, +5 ms: the object's readings are the 2 ms stream 2.5 places earlier (largest difference 1.4e-20; rotations left out): pass
+7. way 2, +5 ms: the object's readings are the 2 ms stream 2.5 places earlier (largest difference 1.4e-20; rotations left out): pass
+7. way 1, +10 ms: the object's readings are the 2 ms stream 5 places earlier (largest difference 0.0e+00; rotations left out): pass
+7. way 2, +10 ms: the object's readings are the 2 ms stream 5 places earlier (largest difference 0.0e+00; rotations left out): pass
+7. way 1, +20 ms: the object's readings are the 2 ms stream 10 places earlier (largest difference 0.0e+00; rotations left out): pass
+7. way 2, +20 ms: the object's readings are the 2 ms stream 10 places earlier (largest difference 0.0e+00; rotations left out): pass
+8. fixed: way 1 leaves the robot's own readings as they are (largest difference 0.0e+00); way 2 moves them (smallest largest difference 2.1e-03): pass
+8. fixed_neg: way 1 leaves the robot's own readings as they are (largest difference 0.0e+00); way 2 moves them (smallest largest difference 2.0e-03): pass
+8. random: way 1 leaves the robot's own readings as they are (largest difference 0.0e+00); way 2 moves them (smallest largest difference 1.8e-03): pass
+8. corrected: way 1 leaves the robot's own readings as they are (largest difference 0.0e+00); way 2 moves them (smallest largest difference 2.8e-04): pass
+9. 5 ms: unknown errors lie within +-5 ms (from -5.0 to 5.0, mean +0.3, 200 different values); what is left after correction lies within +-1 ms (from -0.98 to 0.96): pass
+   the same errors are used in both ways: pass
+9. 10 ms: unknown errors lie within +-10 ms (from -9.8 to 10.0, mean -0.3, 200 different values); what is left after correction lies within +-1 ms (from -1.00 to 1.00): pass
+   the same errors are used in both ways: pass
+9. 20 ms: unknown errors lie within +-20 ms (from -20.0 to 19.8, mean +0.5, 200 different values); what is left after correction lies within +-1 ms (from -0.99 to 0.97): pass
+   the same errors are used in both ways: pass
+9. 50 ms: unknown errors lie within +-50 ms (from -49.9 to 49.7, mean -3.7, 200 different values); what is left after correction lies within +-1 ms (from -1.00 to 1.00): pass
+   the same errors are used in both ways: pass
+9. 100 ms: unknown errors lie within +-100 ms (from -99.0 to 99.9, mean +6.5, 200 different values); what is left after correction lies within +-1 ms (from -0.95 to 0.99): pass
+   the same errors are used in both ways: pass
+10. unknown 50 ms, way 2: each demonstration carries its own error (largest difference 0.0e+00): pass
+11. training and kept-out demonstrations: 180 and 20, none in both, the file's own lists: pass
+ALL PASS

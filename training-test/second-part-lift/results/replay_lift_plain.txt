@@ -1,0 +1,9 @@
+plain: the installed gripper as it is (for comparison; nothing is kept)
+task lift: 200 demonstrations, 9666 rows, 25 inner steps of 2 ms per row
+demonstrations that end in success in the file: 200
+the observation of each stored state, read here, against the stored observation, largest difference: 0.000e+00
+end of a replayed step against the file's next row, robot0_eef_pos: median 4.35e-16, 99% 1.02e-04, largest 2.50e-04
+end of a replayed step against the file's next row, robot0_eef_quat: median 3.33e-16, 99% 6.28e-05, largest 2.17e-04
+end of a replayed step against the file's next row, robot0_gripper_qpos: median 6.94e-18, 99% 1.04e-03, largest 1.48e-03
+end of a replayed step against the file's next row, object: median 9.71e-11, 99% 3.37e-03, largest 1.68e-02
+time: 112 s

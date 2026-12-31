@@ -1,0 +1,7 @@
+# Text files have LF line ends on every system, so that the scripts run and the comparisons of files hold.
+* text=auto eol=lf
+# The result files are kept byte for byte: no conversion of line ends.
+*.csv -text
+*.jsonl -text
+*.mcap binary
+*.png binary

@@ -1,0 +1,66 @@
+{
+  "layout": "example-device-recording/1",
+  "session": "9e0ccfbc847e2e1f60fb28f66932bd9e",
+  "device": {
+    "id": "head",
+    "role": "leader",
+    "maker": "Example Maker",
+    "model": "Example Head Camera",
+    "serial": "EX-000123",
+    "software": "1.4.0",
+    "clock_ppm": 50,
+    "clock_step_ns": 1
+  },
+  "streams": [
+    {
+      "name": "head/image/left",
+      "file": "image_left.jsonl",
+      "kind": "image",
+      "instant": "exposure_start",
+      "exposure_exact": true,
+      "same_trigger": [
+        "head/image/right"
+      ],
+      "own_ns": 80000,
+      "line_ns": 0,
+      "rate_hz": 30,
+      "encoding": null,
+      "changes": []
+    },
+    {
+      "name": "head/image/right",
+      "file": "image_right.jsonl",
+      "kind": "image",
+      "instant": "exposure_start",
+      "exposure_exact": true,
+      "same_trigger": [
+        "head/image/left"
+      ],
+      "own_ns": 80000,
+      "line_ns": 0,
+      "rate_hz": 30,
+      "encoding": null,
+      "changes": []
+    },
+    {
+      "name": "head/motion",
+      "file": "motion.jsonl",
+      "kind": "motion",
+      "instant": "sample",
+      "own_ns": 30000,
+      "rate_hz": 100,
+      "changes": []
+    },
+    {
+      "name": "head/sync",
+      "file": "sync.jsonl",
+      "kind": "sync"
+    }
+  ],
+  "time_of_day": {
+    "device_ns": 25000000000,
+    "utc_ns": "1798452000000000000",
+    "unc_ns": 20000000,
+    "source": "network"
+  }
+}

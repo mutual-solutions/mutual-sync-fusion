@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Two tests. Left: a board with running lamps is one more device of the session, and a camera looks at it. The lamp in the image shows when the image was taken, and the file must state the same. Right: a hammer closes a contact when it hits the device. The contact, the motion sensor, the microphone and the camera must all show the tap at the same moment." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Two tests. Left: a board with running lamps is one more device of the session, and a camera looks at it. The lamp in the image shows when the image was taken, and the file must state the same. Right: a hammer closes a contact when it hits the device. The contact, the motion sensor, the microphone and the camera must all show the tap at the same moment.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="420" fill="#ffffff"/>
+<rect x="24" y="16" width="414" height="390" rx="8" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="42" y="44" font-size="16" fill="#191919" text-anchor="start" font-weight="600">T2: the light clock, for cameras</text>
+<text x="42" y="66" font-size="13" fill="#5f5f5f" text-anchor="start">Lamps light up one after another, each for 0.005 ms</text>
+<rect x="462" y="16" width="414" height="390" rx="8" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="480" y="44" font-size="16" fill="#191919" text-anchor="start" font-weight="600">T3: the tap, for the other sensors</text>
+<text x="480" y="66" font-size="13" fill="#5f5f5f" text-anchor="start">A hammer hits the device 20 times, at irregular intervals</text>
+<path d="M352 128L204 90M352 128L204 169" fill="none" stroke="#bdbdbd" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="88" width="158" height="83" rx="4" fill="#2b2b2b" stroke="none" stroke-width="1.5"/>
+<circle cx="53.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="68.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="83.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="98.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="113.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="128.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="143.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="158.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="173.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="188.5" cy="99.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="53.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="68.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="83.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="98.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="113.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="128.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="143.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="158.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="173.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="188.5" cy="114.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="53.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="68.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="83.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="98.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="113.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="128.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="143.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="158.5" cy="129.5" r="4.5" fill="#ffb13d"/>
+<circle cx="173.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="188.5" cy="129.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="53.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="68.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="83.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="98.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="113.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="128.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="143.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="158.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="173.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="188.5" cy="144.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="53.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="68.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="83.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="98.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="113.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="128.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="143.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="158.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="173.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<circle cx="188.5" cy="159.5" r="4.5" fill="#6b6b6b"/>
+<rect x="340" y="113" width="44" height="30" rx="5" fill="#191919" stroke="none" stroke-width="1.5"/>
+<circle cx="362" cy="128" r="9" fill="#ffffff"/><circle cx="362" cy="128" r="5" fill="#191919"/>
+<text x="362" y="162" font-size="13" fill="#191919" text-anchor="middle">a camera</text>
+<text x="42" y="192" font-size="13" fill="#5f5f5f" text-anchor="start">The board is one more device of the session,</text>
+<text x="42" y="210" font-size="13" fill="#5f5f5f" text-anchor="start">so its lamps have a time on the timeline.</text>
+<rect x="296" y="228" width="32" height="92" rx="0" fill="#e9f2fd" stroke="none" stroke-width="1.5"/>
+<text x="42" y="251" font-size="13" fill="#191919" text-anchor="start">the lamp in the image</text>
+<path d="M296 246L328 246" fill="none" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="312" cy="246" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="42" y="279" font-size="13" fill="#191919" text-anchor="start">the image, in the file</text>
+<path d="M292 274L348 274" fill="none" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="320" cy="274" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="42" y="307" font-size="13" fill="#191919" text-anchor="start">an image stamped late</text>
+<path d="M362 302L418 302" fill="none" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="390" cy="302" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M236 326L424 326" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="424" y="344" font-size="13" fill="#5f5f5f" text-anchor="end">time</text>
+<text x="42" y="366" font-size="13" fill="#191919" text-anchor="start">The first two must agree, to within their gaps and one lamp</text>
+<text x="42" y="383.55" font-size="13" fill="#191919" text-anchor="start">step. The third does not.</text>
+<rect x="500" y="128" width="116" height="30" rx="5" fill="#f5f6f7" stroke="#191919" stroke-width="1.5"/>
+<text x="558" y="148" font-size="13" fill="#191919" text-anchor="middle">the device</text>
+<path d="M558 88v26" fill="none" stroke="#f47230" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M546 110h24v10h-24z" fill="#f47230" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570 115h60v28h-14" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="112" font-size="13" fill="#5f5f5f" text-anchor="start">a contact closes, and the device</text>
+<text x="640" y="130" font-size="13" fill="#5f5f5f" text-anchor="start">stamps that too</text>
+<rect x="688" y="176" width="24" height="148" rx="0" fill="#e9f2fd" stroke="none" stroke-width="1.5"/>
+<text x="482" y="199" font-size="13" fill="#191919" text-anchor="start">the contact</text>
+<path d="M604 200H700V187H726V200H856" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="482" y="227" font-size="13" fill="#191919" text-anchor="start">motion</text>
+<path d="M604 222H698l3 -11l4 19l4 -13l3 5H856" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="482" y="255" font-size="13" fill="#191919" text-anchor="start">sound</text>
+<path d="M604 250H698l3 -11l4 19l4 -13l3 5H856" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="482" y="283" font-size="13" fill="#191919" text-anchor="start">images</text>
+<rect x="604" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<rect x="647" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<rect x="690" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<circle cx="707" cy="278" r="4" fill="#ffb13d"/>
+<rect x="733" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<circle cx="750" cy="278" r="4" fill="#ffb13d"/>
+<rect x="776" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<circle cx="793" cy="278" r="4" fill="#ffb13d"/>
+<rect x="819" y="269" width="34" height="18" rx="2" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/>
+<circle cx="836" cy="278" r="4" fill="#ffb13d"/>
+<text x="482" y="311" font-size="13" fill="#191919" text-anchor="start">stamped late</text>
+<path d="M604 306H760l3 -11l4 19l4 -13l3 5H856" fill="none" stroke="#f47230" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M604 326L856 326" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="856" y="344" font-size="13" fill="#5f5f5f" text-anchor="end">time</text>
+<text x="480" y="366" font-size="13" fill="#191919" text-anchor="start">All must show the tap at the same moment, to within their</text>
+<text x="480" y="383.55" font-size="13" fill="#191919" text-anchor="start">gaps. A sensor that is stamped late does not.</text>
+</svg>

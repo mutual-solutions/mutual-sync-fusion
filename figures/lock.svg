@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" role="img" aria-label="The path of a locked recording. The device encrypts and cannot decrypt. The card and the cloud hold files that cannot be read there. The owner decrypts them with the private key, and encrypts them again for a buyer." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>The path of a locked recording. The device encrypts and cannot decrypt. The card and the cloud hold files that cannot be read there. The owner decrypts them with the private key, and encrypts them again for a buyer.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="336" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Where a locked recording can be read, and where not</text>
+<rect x="24" y="58" width="186" height="166" rx="8" fill="#f5f6f7" stroke="none" stroke-width="1.5"/>
+<text x="40" y="86" font-size="15" fill="#191919" text-anchor="start" font-weight="600">The device</text>
+<text x="40" y="110" font-size="13.5" fill="#191919" text-anchor="start">It has the public key of</text>
+<text x="40" y="128.9" font-size="13.5" fill="#191919" text-anchor="start">the owner. It can encrypt</text>
+<text x="40" y="147.8" font-size="13.5" fill="#191919" text-anchor="start">with it, and it cannot</text>
+<text x="40" y="166.7" font-size="13.5" fill="#191919" text-anchor="start">decrypt.</text>
+<path d="M215 140L241 140" fill="none" stroke="#191919" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<path d="M44 250v-4a6 6 0 0 1 12 0v4" fill="none" stroke="#00a884" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="40" y="249" width="20" height="14" rx="2.5" fill="#00a884" stroke="none" stroke-width="1.5"/>
+<text x="76" y="258" font-size="14" fill="#191919" text-anchor="start" font-weight="600">cannot be read</text>
+<rect x="246" y="58" width="186" height="166" rx="8" fill="#f5f6f7" stroke="none" stroke-width="1.5"/>
+<text x="262" y="86" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Card, network, cloud</text>
+<text x="262" y="110" font-size="13.5" fill="#191919" text-anchor="start">They see the names,</text>
+<text x="262" y="128.9" font-size="13.5" fill="#191919" text-anchor="start">sizes and times of the</text>
+<text x="262" y="147.8" font-size="13.5" fill="#191919" text-anchor="start">files, but not the recorded</text>
+<text x="262" y="166.7" font-size="13.5" fill="#191919" text-anchor="start">data.</text>
+<path d="M437 140L463 140" fill="none" stroke="#191919" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<path d="M266 250v-4a6 6 0 0 1 12 0v4" fill="none" stroke="#00a884" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="262" y="249" width="20" height="14" rx="2.5" fill="#00a884" stroke="none" stroke-width="1.5"/>
+<text x="298" y="258" font-size="14" fill="#191919" text-anchor="start" font-weight="600">cannot be read</text>
+<rect x="468" y="58" width="186" height="166" rx="8" fill="#e2f6f1" stroke="none" stroke-width="1.5"/>
+<text x="484" y="86" font-size="15" fill="#191919" text-anchor="start" font-weight="600">The owner</text>
+<text x="484" y="110" font-size="13.5" fill="#191919" text-anchor="start">Has the private key.</text>
+<text x="484" y="128.9" font-size="13.5" fill="#191919" text-anchor="start">Decrypts, makes the</text>
+<text x="484" y="147.8" font-size="13.5" fill="#191919" text-anchor="start">session file, and</text>
+<text x="484" y="166.7" font-size="13.5" fill="#191919" text-anchor="start">encrypts it again.</text>
+<path d="M659 140L685 140" fill="none" stroke="#191919" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<circle cx="492" cy="252" r="6.5" fill="none" stroke="#257de0" stroke-width="3"/>
+<path d="M498.5 252h17v6M509 252v5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="258" font-size="14" fill="#191919" text-anchor="start" font-weight="600">can be read</text>
+<rect x="690" y="58" width="186" height="166" rx="8" fill="#e2f6f1" stroke="none" stroke-width="1.5"/>
+<text x="706" y="86" font-size="15" fill="#191919" text-anchor="start" font-weight="600">A buyer</text>
+<text x="706" y="110" font-size="13.5" fill="#191919" text-anchor="start">Gets a copy that is</text>
+<text x="706" y="128.9" font-size="13.5" fill="#191919" text-anchor="start">encrypted for the buyer's</text>
+<text x="706" y="147.8" font-size="13.5" fill="#191919" text-anchor="start">own key. The owner's</text>
+<text x="706" y="166.7" font-size="13.5" fill="#191919" text-anchor="start">key stays with the</text>
+<text x="706" y="185.6" font-size="13.5" fill="#191919" text-anchor="start">owner.</text>
+<circle cx="714" cy="252" r="6.5" fill="none" stroke="#257de0" stroke-width="3"/>
+<path d="M720.5 252h17v6M731 252v5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="258" font-size="14" fill="#191919" text-anchor="start" font-weight="600">can be read</text>
+<text x="24" y="296" font-size="13" fill="#5f5f5f" text-anchor="start">The owner generates the pair of keys and gives the device only the public one. A stolen device holds no key that decrypts a recording.</text>
+<text x="24" y="316" font-size="13" fill="#5f5f5f" text-anchor="start">Files are encrypted one by one, in the open format age.</text>
+</svg>

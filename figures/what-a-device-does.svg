@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-label="What a device does, and what it writes: a description, one row for every measurement, one row for every exchange of messages, and a list of its files. Two programs come with the standard. The kit checks these files and names the broken rules that it finds. The converter puts the rows of all devices on one timeline, in one file." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>What a device does, and what it writes: a description, one row for every measurement, one row for every exchange of messages, and a list of its files. Two programs come with the standard. The kit checks these files and names the broken rules that it finds. The converter puts the rows of all devices on one timeline, in one file.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="462" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">What your device does</text>
+<text x="402" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">What it writes</text>
+<text x="640" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">What comes with the standard</text>
+<rect x="402" y="52" width="176" height="364" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6"/>
+<text x="416" y="77" font-size="14" fill="#191919" text-anchor="start" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">hand_left/</text>
+<text x="416" y="95" font-size="12.5" fill="#5f5f5f" text-anchor="start">the folder of a left glove</text>
+<rect x="24" y="90" width="330" height="72" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="38" y="112" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Once</text>
+<text x="38" y="131" font-size="12.5" fill="#5f5f5f" text-anchor="start">Writes its name, its sensors, and how much too fast</text>
+<text x="38" y="146.625" font-size="12.5" fill="#5f5f5f" text-anchor="start">or slow its clock can run (from the data sheet)</text>
+<path d="M358 126L396 126" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="426" y="131" font-size="13.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">recording.json</text>
+<rect x="24" y="172" width="330" height="72" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="38" y="194" font-size="14" fill="#191919" text-anchor="start" font-weight="600">For every measurement</text>
+<text x="38" y="213" font-size="12.5" fill="#5f5f5f" text-anchor="start">Writes one row: the time on its clock, and what the</text>
+<text x="38" y="228.625" font-size="12.5" fill="#5f5f5f" text-anchor="start">sensor measured</text>
+<path d="M358 208L396 208" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="426" y="202" font-size="13.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">motion.jsonl</text>
+<text x="426" y="224" font-size="13.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">image.jsonl</text>
+<rect x="24" y="254" width="330" height="72" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="38" y="276" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Every 2 seconds</text>
+<text x="38" y="295" font-size="12.5" fill="#5f5f5f" text-anchor="start">Exchanges two messages with the leading device,</text>
+<text x="38" y="310.625" font-size="12.5" fill="#5f5f5f" text-anchor="start">whose clock is the timeline. Records their times</text>
+<path d="M358 290L396 290" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="426" y="295" font-size="13.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sync.jsonl</text>
+<rect x="24" y="336" width="330" height="72" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="38" y="358" font-size="14" fill="#191919" text-anchor="start" font-weight="600">When a file is closed</text>
+<text x="38" y="377" font-size="12.5" fill="#5f5f5f" text-anchor="start">Adds it to a list, with its size and SHA-256, so that</text>
+<text x="38" y="392.625" font-size="12.5" fill="#5f5f5f" text-anchor="start">loss and damage are detected</text>
+<path d="M358 372L396 372" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="426" y="377" font-size="13.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">files.json</text>
+<path d="M582 176L634 176" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<rect x="640" y="88" width="236" height="180" rx="8" fill="#e9f2fd" stroke="none" stroke-width="1.5"/>
+<text x="656" y="113" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The kit</text>
+<text x="862" y="113" font-size="13" fill="#5f5f5f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">kit.py</text>
+<text x="656" y="134" font-size="13" fill="#191919" text-anchor="start">A program that checks these files</text>
+<text x="656" y="151.55" font-size="13" fill="#191919" text-anchor="start">before you deliver them. For every</text>
+<text x="656" y="169.1" font-size="13" fill="#191919" text-anchor="start">rule that it can check, it reports:</text>
+<text x="656" y="212" font-size="13" fill="#0a8f1f" text-anchor="start" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ok</text>
+<text x="696" y="212" font-size="13" fill="#191919" text-anchor="start">no mistake found</text>
+<text x="656" y="232" font-size="13" fill="#c93233" text-anchor="start" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">FAIL</text>
+<text x="696" y="232" font-size="13" fill="#191919" text-anchor="start">a mistake, and what to do</text>
+<text x="656" y="252" font-size="13" fill="#9a6400" text-anchor="start" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">look</text>
+<text x="696" y="252" font-size="13" fill="#191919" text-anchor="start">check this yourself</text>
+<path d="M758 272L758 290" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<rect x="640" y="296" width="236" height="120" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6"/>
+<text x="656" y="321" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The converter</text>
+<text x="862" y="321" font-size="13" fill="#5f5f5f" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">fuse.py</text>
+<text x="656" y="343" font-size="13" fill="#191919" text-anchor="start">A program that puts the rows of</text>
+<text x="656" y="360.55" font-size="13" fill="#191919" text-anchor="start">all devices on one timeline, in</text>
+<text x="656" y="378.1" font-size="13" fill="#191919" text-anchor="start">one file. It states a bound on the</text>
+<text x="656" y="395.65" font-size="13" fill="#191919" text-anchor="start">error of each time</text>
+<text x="24" y="444" font-size="13" fill="#5f5f5f" text-anchor="start">The other devices write such a folder too.</text>
+</svg>

@@ -1,0 +1,174 @@
+{
+  "device": "head",
+  "serial": "EX-000123",
+  "date": "2026-11-30",
+  "method": "A printed checkerboard, 40 images from 0.3 to 1.2 m. The reprojection errors are from 20 other images.",
+  "values": [
+    {
+      "stream": "head/image/left",
+      "what": "image_size",
+      "value": [
+        1920,
+        1200
+      ],
+      "unit": "px",
+      "source": "design"
+    },
+    {
+      "stream": "head/image/left",
+      "what": "focal_length",
+      "value": [
+        1010.5,
+        1011.2
+      ],
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/left",
+      "what": "principal_point",
+      "value": [
+        958.1,
+        601.7
+      ],
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/left",
+      "what": "distortion_model",
+      "value": "plumb_bob",
+      "unit": null,
+      "source": "design"
+    },
+    {
+      "stream": "head/image/left",
+      "what": "distortion",
+      "value": [
+        -0.1121,
+        0.0314,
+        0.0002,
+        -0.0004,
+        0.0
+      ],
+      "unit": null,
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/left",
+      "what": "reprojection_error",
+      "value": 0.21,
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "image_size",
+      "value": [
+        1920,
+        1200
+      ],
+      "unit": "px",
+      "source": "design"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "focal_length",
+      "value": [
+        1009.8,
+        1010.9
+      ],
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "principal_point",
+      "value": [
+        961.4,
+        598.9
+      ],
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "distortion_model",
+      "value": "plumb_bob",
+      "unit": null,
+      "source": "design"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "distortion",
+      "value": [
+        -0.1098,
+        0.0297,
+        -0.0003,
+        0.0001,
+        0.0
+      ],
+      "unit": null,
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "what": "reprojection_error",
+      "value": 0.23,
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "relative_to": "head/image/left",
+      "what": "translation",
+      "value": [
+        0.0641,
+        0.0002,
+        -0.0003
+      ],
+      "unit": "m",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "relative_to": "head/image/left",
+      "what": "rotation",
+      "value": [
+        0.0012,
+        -0.0031,
+        0.0007
+      ],
+      "unit": "rad",
+      "source": "measured"
+    },
+    {
+      "stream": "head/image/right",
+      "relative_to": "head/image/left",
+      "what": "reprojection_error",
+      "value": 0.31,
+      "unit": "px",
+      "source": "measured"
+    },
+    {
+      "stream": "head/motion",
+      "relative_to": "head/image/left",
+      "what": "translation",
+      "value": [
+        0.032,
+        -0.011,
+        -0.006
+      ],
+      "unit": "m",
+      "source": "design"
+    },
+    {
+      "stream": "head/motion",
+      "relative_to": "head/image/left",
+      "what": "rotation",
+      "value": null,
+      "unit": "rad",
+      "source": "unknown"
+    }
+  ]
+}

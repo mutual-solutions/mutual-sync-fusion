@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="488" viewBox="0 0 1180 488" font-family="Helvetica, Arial, sans-serif">
+<rect width="1180" height="488" fill="#ffffff"/>
+<text x="70" y="30" font-size="19" font-weight="bold" fill="#191919">Public benchmark: tries solved after training on data with a timing error</text>
+<text x="70" y="52" font-size="13" fill="#666666">Each point: the mean over the models of a set, 50 tries per model.  Grey band: the models trained on perfect timing, mean ± 1 standard error.</text>
+<line x1="70" y1="82" x2="96" y2="82" stroke="#257de0" stroke-width="2"/><circle cx="83.0" cy="82.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="103" y="86" font-size="13" fill="#191919">fixed, readings older</text>
+<line x1="260.6" y1="82" x2="286.6" y2="82" stroke="#f47230" stroke-width="2"/><rect x="269.1" y="77.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="293.6" y="86" font-size="13" fill="#191919">fixed, readings from after the command</text>
+<line x1="563.4" y1="82" x2="589.4" y2="82" stroke="#00b894" stroke-width="2"/><path d="M 576.4 76.0 L 581.9 86.5 L 570.9 86.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="596.4" y="86" font-size="13" fill="#191919">unknown, differs per demonstration</text>
+<line x1="839.8" y1="82" x2="865.8" y2="82" stroke="#f2a600" stroke-width="2"/><path d="M 852.8 76.0 L 858.8 82.0 L 852.8 88.0 L 846.8 82.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="872.8" y="86" font-size="13" fill="#191919">known and corrected to 1 ms</text>
+<text x="70" y="118" font-size="14" font-weight="bold" fill="#191919">Lift, way 1: the object's readings against the robot's</text>
+<text x="70" y="135" font-size="12" fill="#666666">10 models per point</text>
+<line x1="70" y1="396.0" x2="490" y2="396.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="400.0" font-size="12" fill="#666666" text-anchor="end">0 %</text>
+<line x1="70" y1="371.0" x2="490" y2="371.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="375.0" font-size="12" fill="#666666" text-anchor="end">10 %</text>
+<line x1="70" y1="346.0" x2="490" y2="346.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="350.0" font-size="12" fill="#666666" text-anchor="end">20 %</text>
+<line x1="70" y1="321.0" x2="490" y2="321.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="325.0" font-size="12" fill="#666666" text-anchor="end">30 %</text>
+<line x1="70" y1="296.0" x2="490" y2="296.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="300.0" font-size="12" fill="#666666" text-anchor="end">40 %</text>
+<line x1="70" y1="271.0" x2="490" y2="271.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="275.0" font-size="12" fill="#666666" text-anchor="end">50 %</text>
+<line x1="70" y1="246.0" x2="490" y2="246.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="250.0" font-size="12" fill="#666666" text-anchor="end">60 %</text>
+<line x1="70" y1="221.0" x2="490" y2="221.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="225.0" font-size="12" fill="#666666" text-anchor="end">70 %</text>
+<line x1="70" y1="196.0" x2="490" y2="196.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="200.0" font-size="12" fill="#666666" text-anchor="end">80 %</text>
+<line x1="70" y1="171.0" x2="490" y2="171.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="175.0" font-size="12" fill="#666666" text-anchor="end">90 %</text>
+<line x1="70" y1="146.0" x2="490" y2="146.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62" y="150.0" font-size="12" fill="#666666" text-anchor="end">100 %</text>
+<rect x="70" y="156.3" width="420" height="5.4" fill="#9a9a9a" opacity="0.30"/>
+<line x1="70" y1="159.0" x2="490" y2="159.0" stroke="#7a7a7a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="70" y1="396" x2="490" y2="396" stroke="#c2c2c2" stroke-width="1"/>
+<text x="98.0" y="414" font-size="12" fill="#666666" text-anchor="middle">5 ms</text>
+<text x="189.0" y="414" font-size="12" fill="#666666" text-anchor="middle">10 ms</text>
+<text x="280.0" y="414" font-size="12" fill="#666666" text-anchor="middle">20 ms</text>
+<text x="371.0" y="414" font-size="12" fill="#666666" text-anchor="middle">50 ms</text>
+<text x="462.0" y="414" font-size="12" fill="#666666" text-anchor="middle">100 ms</text>
+<text x="280.0" y="434" font-size="12" fill="#666666" text-anchor="middle">size of the timing error in the training set</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" points="98.0,158.0 189.0,159.5 280.0,156.5 371.0,163.0 462.0,229.0"/>
+<circle cx="98.0" cy="158.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="189.0" cy="159.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="280.0" cy="156.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="371.0" cy="163.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="462.0" cy="229.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" points="98.0,160.0 189.0,162.0 280.0,159.0 371.0,194.0 462.0,385.5"/>
+<rect x="93.5" y="155.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="184.5" y="157.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="275.5" y="154.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="366.5" y="189.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="457.5" y="381.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" points="98.0,158.0 189.0,159.0 280.0,157.5 371.0,158.5 462.0,159.0"/>
+<path d="M 98.0 152.0 L 103.5 162.5 L 92.5 162.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 189.0 153.0 L 194.5 163.5 L 183.5 163.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 280.0 151.5 L 285.5 162.0 L 274.5 162.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 371.0 152.5 L 376.5 163.0 L 365.5 163.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 462.0 153.0 L 467.5 163.5 L 456.5 163.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" points="98.0,158.5 189.0,158.5 280.0,157.0 371.0,157.0 462.0,158.0"/>
+<path d="M 98.0 152.5 L 104.0 158.5 L 98.0 164.5 L 92.0 158.5 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 189.0 152.5 L 195.0 158.5 L 189.0 164.5 L 183.0 158.5 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 280.0 151.0 L 286.0 157.0 L 280.0 163.0 L 274.0 157.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 371.0 151.0 L 377.0 157.0 L 371.0 163.0 L 365.0 157.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 462.0 152.0 L 468.0 158.0 L 462.0 164.0 L 456.0 158.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<rect x="496" y="153.0" width="9" height="9" rx="2" fill="#f2a600"/>
+<text x="510" y="162.0" font-size="12" fill="#191919">95 %</text>
+<rect x="496" y="167.0" width="9" height="9" rx="2" fill="#00b894"/>
+<text x="510" y="176.0" font-size="12" fill="#191919">95 %</text>
+<rect x="496" y="224.0" width="9" height="9" rx="2" fill="#257de0"/>
+<text x="510" y="233.0" font-size="12" fill="#191919">67 %</text>
+<rect x="496" y="380.5" width="9" height="9" rx="2" fill="#f47230"/>
+<text x="510" y="389.5" font-size="12" fill="#191919">4 %</text>
+<text x="76" y="388" font-size="12" fill="#666666">dashed line: perfect timing, 95 %</text>
+<text x="640" y="118" font-size="14" font-weight="bold" fill="#191919">Lift, way 2: all readings against the command</text>
+<text x="640" y="135" font-size="12" fill="#666666">10 models per point</text>
+<line x1="640" y1="396.0" x2="1060" y2="396.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="400.0" font-size="12" fill="#666666" text-anchor="end">0 %</text>
+<line x1="640" y1="371.0" x2="1060" y2="371.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="375.0" font-size="12" fill="#666666" text-anchor="end">10 %</text>
+<line x1="640" y1="346.0" x2="1060" y2="346.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="350.0" font-size="12" fill="#666666" text-anchor="end">20 %</text>
+<line x1="640" y1="321.0" x2="1060" y2="321.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="325.0" font-size="12" fill="#666666" text-anchor="end">30 %</text>
+<line x1="640" y1="296.0" x2="1060" y2="296.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="300.0" font-size="12" fill="#666666" text-anchor="end">40 %</text>
+<line x1="640" y1="271.0" x2="1060" y2="271.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="275.0" font-size="12" fill="#666666" text-anchor="end">50 %</text>
+<line x1="640" y1="246.0" x2="1060" y2="246.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="250.0" font-size="12" fill="#666666" text-anchor="end">60 %</text>
+<line x1="640" y1="221.0" x2="1060" y2="221.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="225.0" font-size="12" fill="#666666" text-anchor="end">70 %</text>
+<line x1="640" y1="196.0" x2="1060" y2="196.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="200.0" font-size="12" fill="#666666" text-anchor="end">80 %</text>
+<line x1="640" y1="171.0" x2="1060" y2="171.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="175.0" font-size="12" fill="#666666" text-anchor="end">90 %</text>
+<line x1="640" y1="146.0" x2="1060" y2="146.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="632" y="150.0" font-size="12" fill="#666666" text-anchor="end">100 %</text>
+<rect x="640" y="156.3" width="420" height="5.4" fill="#9a9a9a" opacity="0.30"/>
+<line x1="640" y1="159.0" x2="1060" y2="159.0" stroke="#7a7a7a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="640" y1="396" x2="1060" y2="396" stroke="#c2c2c2" stroke-width="1"/>
+<text x="668.0" y="414" font-size="12" fill="#666666" text-anchor="middle">5 ms</text>
+<text x="759.0" y="414" font-size="12" fill="#666666" text-anchor="middle">10 ms</text>
+<text x="850.0" y="414" font-size="12" fill="#666666" text-anchor="middle">20 ms</text>
+<text x="941.0" y="414" font-size="12" fill="#666666" text-anchor="middle">50 ms</text>
+<text x="1032.0" y="414" font-size="12" fill="#666666" text-anchor="middle">100 ms</text>
+<text x="850.0" y="434" font-size="12" fill="#666666" text-anchor="middle">size of the timing error in the training set</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" points="668.0,157.0 759.0,155.0 850.0,157.0 941.0,152.0 1032.0,154.5"/>
+<circle cx="668.0" cy="157.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="759.0" cy="155.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="850.0" cy="157.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="941.0" cy="152.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1032.0" cy="154.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" points="668.0,157.5 759.0,158.5 850.0,168.5 941.0,210.0 1032.0,306.0"/>
+<rect x="663.5" y="153.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="754.5" y="154.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="845.5" y="164.0" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="936.5" y="205.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="1027.5" y="301.5" width="9" height="9" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" points="668.0,154.5 759.0,159.0 850.0,161.0 941.0,162.0 1032.0,163.0"/>
+<path d="M 668.0 148.5 L 673.5 159.0 L 662.5 159.0 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 759.0 153.0 L 764.5 163.5 L 753.5 163.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 850.0 155.0 L 855.5 165.5 L 844.5 165.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 941.0 156.0 L 946.5 166.5 L 935.5 166.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1032.0 157.0 L 1037.5 167.5 L 1026.5 167.5 Z" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polyline fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" points="668.0,158.5 759.0,161.0 850.0,157.5 941.0,159.5 1032.0,157.0"/>
+<path d="M 668.0 152.5 L 674.0 158.5 L 668.0 164.5 L 662.0 158.5 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 759.0 155.0 L 765.0 161.0 L 759.0 167.0 L 753.0 161.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 850.0 151.5 L 856.0 157.5 L 850.0 163.5 L 844.0 157.5 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 941.0 153.5 L 947.0 159.5 L 941.0 165.5 L 935.0 159.5 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1032.0 151.0 L 1038.0 157.0 L 1032.0 163.0 L 1026.0 157.0 Z" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<rect x="1066" y="149.5" width="9" height="9" rx="2" fill="#257de0"/>
+<text x="1080" y="158.5" font-size="12" fill="#191919">97 %</text>
+<rect x="1066" y="163.5" width="9" height="9" rx="2" fill="#f2a600"/>
+<text x="1080" y="172.5" font-size="12" fill="#191919">96 %</text>
+<rect x="1066" y="177.5" width="9" height="9" rx="2" fill="#00b894"/>
+<text x="1080" y="186.5" font-size="12" fill="#191919">93 %</text>
+<rect x="1066" y="301.0" width="9" height="9" rx="2" fill="#f47230"/>
+<text x="1080" y="310.0" font-size="12" fill="#191919">36 %</text>
+<text x="646" y="388" font-size="12" fill="#666666">dashed line: perfect timing, 95 %</text>
+<text x="70" y="472" font-size="12" fill="#666666">A simulation on public demonstrations (robomimic, robosuite), not recordings of any device.  "Readings older": older than the command.  Way 1 shifts the object's readings, way 2 all readings.</text>
+</svg>

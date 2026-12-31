@@ -1,0 +1,58 @@
+400 sessions for every line
+  size  exchange    noticed   wrong rows  off by at most
+no condition is violated
+         every  2 s     0.0 %       0.0 %
+         every 10 s     0.0 %       0.0 %
+A1: the follower's clock is set back, between two exchanges
+ 0.2 ms  every  2 s     0.0 %       0.0 %     0.050 ms
+ 0.2 ms  every 10 s     0.0 %       0.0 %     0.036 ms
+ 0.5 ms  every  2 s     0.8 %       5.3 %     0.339 ms
+ 0.5 ms  every 10 s     0.0 %       1.6 %     0.293 ms
+   1 ms  every  2 s    64.5 %      28.4 %     0.705 ms
+   1 ms  every 10 s     6.5 %      21.8 %     0.806 ms
+   2 ms  every  2 s   100.0 %     no rows
+   2 ms  every 10 s    89.2 %      49.6 %     1.604 ms
+   3 ms  every  2 s   100.0 %     no rows
+   3 ms  every 10 s    98.5 %      36.2 %     2.443 ms
+   5 ms  every  2 s   100.0 %     no rows
+   5 ms  every 10 s    99.2 %      30.4 %     4.759 ms
+ 100 ms  every  2 s   100.0 %     no rows
+ 100 ms  every 10 s   100.0 %     no rows
+A1: the same, after the last exchange
+   1 ms  every  2 s     0.0 %       3.3 %     0.747 ms
+   5 ms  every  2 s     0.0 %       3.3 %     4.823 ms
+   6 ms  every  2 s   100.0 %     no rows
+ 100 ms  every  2 s   100.0 %     no rows
+A2: every send stamp is read after the message has left, later by half of this up to all of it
+ 0.1 ms  every  2 s     0.0 %       0.1 %     0.041 ms
+ 0.1 ms  every 10 s     0.0 %       0.0 %     0.029 ms
+ 0.3 ms  every  2 s     2.0 %      16.3 %     0.249 ms
+ 0.3 ms  every 10 s     0.0 %       3.5 %     0.212 ms
+ 0.5 ms  every  2 s    38.0 %      66.9 %     0.400 ms
+ 0.5 ms  every 10 s     5.5 %      21.3 %     0.409 ms
+   1 ms  every  2 s   100.0 %     no rows
+   1 ms  every 10 s    79.5 %      76.2 %     0.735 ms
+   3 ms  every  2 s   100.0 %     no rows
+   3 ms  every 10 s   100.0 %     no rows
+A3: the clocks move apart this many times as fast as allowed
+  1.2 x  every  2 s     7.5 %      50.0 %     0.366 ms
+  1.2 x  every 10 s     0.0 %      16.0 %     0.364 ms
+  1.5 x  every  2 s    99.2 %      92.5 %     0.627 ms
+  1.5 x  every 10 s    48.2 %      77.1 %     0.886 ms
+    2 x  every  2 s   100.0 %     no rows
+    2 x  every 10 s   100.0 %     no rows
+    3 x  every  2 s   100.0 %     no rows
+    3 x  every 10 s   100.0 %     no rows
+A4: the stamps of two exchanges are mixed
+         every  2 s   100.0 %     no rows
+         every 10 s   100.0 %     no rows
+A5: every row is stamped late by this much
+   1 ms  every  2 s     0.0 %     100.0 %     0.929 ms
+  10 ms  every  2 s     0.0 %     100.0 %     9.910 ms
+A5: three rows in ten wait up to this long before they are stamped, in a queue that keeps their order
+   1 ms  every  2 s     0.0 %      17.3 %     0.864 ms
+  10 ms  every  2 s     0.0 %      38.4 %     9.848 ms
+A5: three rows in ten are stamped late by up to this much, and they need not stay in order
+   1 ms  every  2 s     0.0 %      17.3 %     0.892 ms
+  10 ms  every  2 s   100.0 %     no rows
+RESULT: as expected

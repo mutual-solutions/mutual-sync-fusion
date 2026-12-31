@@ -1,0 +1,6 @@
+.MUTUAL_SYNC_Store
+__pycache__/
+*.pyc
+# The benchmark's data file, and the replay that is made from it, are not part of this repository.
+training-test/second-part-lift/data/
+training-test/second-part-lift/cache/

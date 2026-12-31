@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Three devices with three clocks exchange messages and record. A program computes one time for all rows and writes one session file. From that file a model learns. On the way the recordings can be encrypted." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Three devices with three clocks exchange messages and record. A program computes one time for all rows and writes one session file. From that file a model learns. On the way the recordings can be encrypted.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">1  Every device records</text>
+<text x="376" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">2  A program makes one file</text>
+<text x="728" y="32" font-size="15" fill="#191919" text-anchor="start" font-weight="600">3  A model learns</text>
+<rect x="24" y="52" width="246" height="78" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="40" y="78" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Left hand</text>
+<text x="40" y="98" font-size="13" fill="#5f5f5f" text-anchor="start">motion, touch</text>
+<text x="40" y="118" font-size="13" fill="#5f5f5f" text-anchor="start">its own clock</text>
+<rect x="152" y="100" width="104" height="23" rx="5" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="204" y="116" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">318.402 s</text>
+<path d="M274 91L368 116" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<rect x="24" y="186" width="246" height="78" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="40" y="212" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Head camera</text>
+<text x="40" y="232" font-size="13" fill="#5f5f5f" text-anchor="start">images, sound</text>
+<text x="40" y="252" font-size="13" fill="#5f5f5f" text-anchor="start">its own clock</text>
+<rect x="152" y="234" width="104" height="23" rx="5" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="204" y="250" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">7 204.118 s</text>
+<path d="M274 225L368 177.64" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<rect x="24" y="320" width="246" height="78" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="40" y="346" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Right hand</text>
+<text x="40" y="366" font-size="13" fill="#5f5f5f" text-anchor="start">motion, touch</text>
+<text x="40" y="386" font-size="13" fill="#5f5f5f" text-anchor="start">its own clock</text>
+<rect x="152" y="368" width="104" height="23" rx="5" fill="#ffffff" stroke="#d9d9d9" stroke-width="1.5"/>
+<text x="204" y="384" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">52.977 s</text>
+<path d="M274 359L368 239.28" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<path d="M62 135L62 181" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#tail)"/>
+<text x="78" y="155" font-size="13" fill="#191919" text-anchor="start">messages,</text>
+<text x="78" y="172" font-size="13" fill="#191919" text-anchor="start">every 2 seconds</text>
+<path d="M62 269L62 315" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#tail)"/>
+<text x="78" y="289" font-size="13" fill="#191919" text-anchor="start">messages,</text>
+<text x="78" y="306" font-size="13" fill="#191919" text-anchor="start">every 2 seconds</text>
+<rect x="376" y="52" width="314" height="346" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6"/>
+<text x="392" y="78" font-size="15" fill="#191919" text-anchor="start" font-weight="600">The session file</text>
+<text x="392" y="98" font-size="13" fill="#5f5f5f" text-anchor="start">all rows on one timeline, and every calibration</text>
+<text x="394" y="130" font-size="12" fill="#5f5f5f" text-anchor="start">Head camera</text>
+<path d="M394 162L672 162" fill="none" stroke="#d9d9d9" stroke-width="1" stroke-linecap="round"/>
+<rect x="427.5" y="141" width="5" height="21" rx="1" fill="#257de0" stroke="none" stroke-width="1.5"/>
+<rect x="487.5" y="141" width="5" height="21" rx="1" fill="#257de0" stroke="none" stroke-width="1.5"/>
+<rect x="547.5" y="141" width="5" height="21" rx="1" fill="#257de0" stroke="none" stroke-width="1.5"/>
+<rect x="607.5" y="141" width="5" height="21" rx="1" fill="#257de0" stroke="none" stroke-width="1.5"/>
+<text x="394" y="192" font-size="12" fill="#5f5f5f" text-anchor="start">Left hand</text>
+<path d="M394 224L672 224" fill="none" stroke="#d9d9d9" stroke-width="1" stroke-linecap="round"/>
+<rect x="399" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="413" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="427" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="441" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="455" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="469" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="483" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="497" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="511" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="525" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="539" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="553" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="567" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="581" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="595" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="609" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="637" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="651" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="665" y="208" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<text x="394" y="254" font-size="12" fill="#5f5f5f" text-anchor="start">Right hand</text>
+<path d="M394 286L672 286" fill="none" stroke="#d9d9d9" stroke-width="1" stroke-linecap="round"/>
+<rect x="405" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="419" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="433" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="447" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="461" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="475" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="489" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="503" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="573" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="587" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="601" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="615" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="629" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="643" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<rect x="657" y="270" width="2" height="16" rx="1" fill="#7db1ec" stroke="none" stroke-width="1.5"/>
+<text x="498" y="262" font-size="12" fill="#5f5f5f" text-anchor="start">lost rows can be detected</text>
+<path d="M490 122L490 312" fill="none" stroke="#f47230" stroke-width="1.6" stroke-linecap="round"/>
+<text x="490" y="328" font-size="13" fill="#191919" text-anchor="middle">the same moment</text>
+<text x="394" y="356" font-size="13" fill="#191919" text-anchor="start">Every time has a guaranteed bound on its</text>
+<text x="394" y="373.55" font-size="13" fill="#191919" text-anchor="start">error, the gap.</text>
+<path d="M694 225L722 225" fill="none" stroke="#5f5f5f" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<rect x="728" y="126" width="148" height="198" rx="8" fill="#f5f6f7" stroke="#d9d9d9" stroke-width="1.5"/>
+<path d="M764 232h34M772 232v-10h18v10" fill="none" stroke="#191919" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M781 220L789 182L826 168" fill="none" stroke="#191919" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M826 168v12M816 192v-12h20v12" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="781" cy="220" r="5" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<circle cx="781" cy="220" r="4.5" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<circle cx="789" cy="182" r="5" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<circle cx="789" cy="182" r="4.5" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<circle cx="826" cy="168" r="5" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<circle cx="826" cy="168" r="4.5" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<rect x="819" y="187" width="14" height="14" rx="2" fill="#f47230" stroke="none" stroke-width="1.5"/>
+<path d="M808 232L860 232" fill="none" stroke="#191919" stroke-width="2.4" stroke-linecap="round"/>
+<text x="744" y="264" font-size="13.5" fill="#191919" text-anchor="start">Image and</text>
+<text x="744" y="282.225" font-size="13.5" fill="#191919" text-anchor="start">movement are from</text>
+<text x="744" y="300.45" font-size="13.5" fill="#191919" text-anchor="start">the same moment</text>
+<rect x="24" y="438" width="508" height="58" rx="8" fill="#e2f6f1" stroke="none" stroke-width="1.5"/>
+<path d="M46 466v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#00a884" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="41" y="465" width="26" height="18" rx="3" fill="#00a884" stroke="none" stroke-width="1.5"/>
+<text x="82" y="463" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">The lock: encryption, from the device to the owner of the recordings</text>
+<text x="82" y="482" font-size="13" fill="#5f5f5f" text-anchor="start">A lost or copied card cannot be read without the owner's private key</text>
+<rect x="548" y="447" width="88.08" height="21" rx="10.5" fill="#e9f2fd" stroke="none" stroke-width="1.5"/>
+<text x="592.04" y="462" font-size="12" fill="#257de0" text-anchor="middle" font-weight="600">mutual Sync</text>
+<text x="638" y="462" font-size="13" fill="#191919" text-anchor="start">the messages and the timeline</text>
+<rect x="548" y="473" width="98.52" height="21" rx="10.5" fill="#e2f6f1" stroke="none" stroke-width="1.5"/>
+<text x="597.26" y="488" font-size="12" fill="#00a884" text-anchor="middle" font-weight="600">mutual Fusion</text>
+<text x="650" y="488" font-size="13" fill="#191919" text-anchor="start">the file, and the lock</text>
+</svg>

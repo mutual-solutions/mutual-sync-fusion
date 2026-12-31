@@ -1,0 +1,12 @@
+PASS  speed 0.2: the demonstrator lifts the block in 250 of 250 episodes
+PASS  speed 0.2: replay of the demonstrator's moves by the robot succeeds in 250 of 250; the grasp point differs from the demonstrator's by at most 0.85 mm along the belt and 1.94 mm in height
+PASS  speed 0.2: pairing checked on 13212 training steps; the largest difference between the training set and the truth at t + delta is 45.3 micrometres
+PASS  speed 0.5: the demonstrator lifts the block in 250 of 250 episodes
+PASS  speed 0.5: replay of the demonstrator's moves by the robot succeeds in 250 of 250; the grasp point differs from the demonstrator's by at most 0.88 mm along the belt and 2.01 mm in height
+PASS  speed 0.5: pairing checked on 13440 training steps; the largest difference between the training set and the truth at t + delta is 46.1 micrometres
+PASS  speed 1.0: the demonstrator lifts the block in 250 of 250 episodes
+PASS  speed 1.0: replay of the demonstrator's moves by the robot succeeds in 250 of 250; the grasp point differs from the demonstrator's by at most 0.92 mm along the belt and 1.74 mm in height
+PASS  speed 1.0: pairing checked on 13452 training steps; the largest difference between the training set and the truth at t + delta is 46.5 micrometres
+PASS  timing errors: fixed sets carry exactly +D or -D; random sets stay within +-D and differ from seed to seed; corrected sets keep at most 1.0 ms
+PASS  the same seed gives the same numbers twice (speed 0.5, first way of feeding, random 20 ms, seed 3: success 90.6 % both times)
+ALL PASS

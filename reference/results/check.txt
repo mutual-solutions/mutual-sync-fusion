@@ -1,0 +1,37 @@
+sh check.sh full, with Lean 4.37.1, on 2026-12-31T13:42Z
+tools: Python 3.9.6, Apple clang version 17.0.0 (clang-1700.0.13.5), cbmc 6.11.0 (cbmc-6.11.0-dirty)
+PASS  Python reference: 56 of 56 vectors pass
+PASS  vectors.json and MutualSyncVectors.lean match their generator
+PASS  Lean 4.37.1: seven files accepted, 121 axiom reports for 121 theorems, no warning, no sorry
+PASS  README.md lists all 121 theorems of the 5 proof files, each with the line of its statement
+PASS  C against Python: 56 vectors and 200000 random cases: 200056 agree, 0 differ
+PASS    longest list: 61 exchanges; largest leader time in size: 9011702858663329 ns, below 2^54
+PASS    cases exactly on a boundary: estimate at LO: 8637, 1 ns below LO: 6881, estimate at HI: 8145, 1 ns above HI: 6927, gap = bar: 28473, gap = bar + 1: 13244, LO = HI: 8722, LO = HI + 1: 4386
+PASS  Lean, run as a program, on the same 200056 cases: 200056 agree with Python, 0 differ
+PASS  deliberate faults in the C version: all 43 faults are detected, each of them by the test vectors alone
+PASS  simulation, 3000 simulated sessions:  promise broken in 0 rows, unknown in 0 rows
+PASS  signs of a fault: 40 simulated sessions for each of 46 cases, two of them without a fault. No false alarm, and every large fault detected
+PASS  CBMC, any inputs, up to 2 exchanges: ** 0 of 89 failed (1 iterations)
+PASS  CBMC, any inputs, up to 3 exchanges: ** 0 of 89 failed (1 iterations)
+PASS  sample session: 46 tests of the session file (T7, T8, T9, parts of T11 and T12, and rules S3, S6, S12, S18, S21, F6 and F8, without the lock)
+
+ALL CHECKS PASSED
+exit=0
+
+sh check.sh (quick), with Lean 4.15.0
+PASS  Python reference: 56 of 56 vectors pass
+PASS  vectors.json and MutualSyncVectors.lean match their generator
+PASS  Lean 4.15.0: seven files accepted, 121 axiom reports for 121 theorems, no warning, no sorry
+PASS  README.md lists all 121 theorems of the 5 proof files, each with the line of its statement
+PASS  C against Python: 56 vectors and 20000 random cases: 20056 agree, 0 differ
+PASS    longest list: 61 exchanges; largest leader time in size: 9011702858663329 ns, below 2^54
+PASS    cases exactly on a boundary: estimate at LO: 841, 1 ns below LO: 670, estimate at HI: 822, 1 ns above HI: 727, gap = bar: 2797, gap = bar + 1: 1334, LO = HI: 881, LO = HI + 1: 427
+PASS  Lean, run as a program, on the same 20056 cases: 20056 agree with Python, 0 differ
+PASS  deliberate faults in the C version: all 43 faults are detected, each of them by the test vectors alone
+PASS  simulation, 40 simulated sessions:  promise broken in 0 rows, unknown in 0 rows
+PASS  signs of a fault: 40 simulated sessions for each of 46 cases, two of them without a fault. No false alarm, and every large fault detected
+PASS  CBMC, any inputs, up to 2 exchanges: ** 0 of 89 failed (1 iterations)
+PASS  sample session: 46 tests of the session file (T7, T8, T9, parts of T11 and T12, and rules S3, S6, S12, S18, S21, F6 and F8, without the lock)
+
+ALL CHECKS PASSED
+exit=0

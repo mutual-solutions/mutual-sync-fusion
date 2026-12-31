@@ -1,0 +1,16 @@
+mutual Sync and mutual Fusion
+Copyright (c) 2026 mutual
+
+Two licences hold in this repository.
+
+1. The texts and the figures: Creative Commons Attribution 4.0 International
+   (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+   You may copy, translate and change them, if you name mutual, link to the
+   licence, and say so if you changed them.
+
+2. The programs, the results and the sample: the MIT licence. Its text is in
+   tools/LICENSE, reference/LICENSE and training-test/LICENSE. The last of the
+   three also names the programs by others that a part of the training test
+   follows, and their licences.
+
+If a README in one of these folders says more about its files, that counts.

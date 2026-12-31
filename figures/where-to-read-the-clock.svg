@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" width="900" height="398" role="img" aria-label="The path of an image and of a motion reading into the file. The clock is read at the trigger, at the exposure, or in the interrupt of the sensor, where the delays are known. After that comes a queue. A time that is read in the program states only when the data arrived." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>The path of an image and of a motion reading into the file. The clock is read at the trigger, at the exposure, or in the interrupt of the sensor, where the delays are known. After that comes a queue. A time that is read in the program states only when the data arrived.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="398" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Where to read the clock</text>
+<rect x="156" y="50" width="330" height="268" rx="0" fill="#e9f2fd" stroke="none" stroke-width="1.5"/>
+<rect x="486" y="50" width="390" height="268" rx="0" fill="#fdeee6" stroke="none" stroke-width="1.5"/>
+<text x="172" y="75" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Read it here: the delays are known</text>
+<text x="500" y="75" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Not here: the delay is not known</text>
+<text x="24" y="159" font-size="14" fill="#191919" text-anchor="start" font-weight="600">An image</text>
+<text x="24" y="257" font-size="14" fill="#191919" text-anchor="start" font-weight="600">A motion reading</text>
+<rect x="500" y="134" width="186" height="40" rx="4" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="593" y="159" font-size="13" fill="#5f5f5f" text-anchor="middle">waits in a queue</text>
+<rect x="700" y="134" width="160" height="40" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+<text x="780" y="159" font-size="13" fill="#191919" text-anchor="middle">your program</text>
+<path d="M700 126L700 174" fill="none" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<circle cx="700" cy="126" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="700" y="114" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">arrival</text>
+<rect x="500" y="232" width="186" height="40" rx="4" fill="#ffffff" stroke="#5f5f5f" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="593" y="257" font-size="13" fill="#5f5f5f" text-anchor="middle">waits in a queue</text>
+<rect x="700" y="232" width="160" height="40" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+<text x="780" y="257" font-size="13" fill="#191919" text-anchor="middle">your program</text>
+<path d="M700 224L700 272" fill="none" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<circle cx="700" cy="224" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="700" y="212" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">arrival</text>
+<rect x="240" y="134" width="126" height="40" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+<text x="303" y="159" font-size="13" fill="#191919" text-anchor="middle">exposure</text>
+<rect x="366" y="134" width="120" height="40" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+<text x="426" y="159" font-size="13" fill="#191919" text-anchor="middle">read-out</text>
+<path d="M198 126L198 174" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="198" cy="126" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="198" y="114" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">trigger</text>
+<path d="M240 126L240 174" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="240" cy="126" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="236" y="114" font-size="13" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">exposure_start</text>
+<text x="486" y="114" font-size="13" fill="#191919" text-anchor="middle">interrupt</text>
+<rect x="240" y="232" width="246" height="40" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+<text x="363" y="257" font-size="13" fill="#191919" text-anchor="middle">filter inside the sensor</text>
+<path d="M240 224L240 272" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="240" cy="224" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="240" y="212" font-size="13" fill="#191919" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sample</text>
+<path d="M486 122L486 174" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<path d="M486 220L486 272" fill="none" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<path d="M482 286L246 286" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="363" y="306" font-size="13" fill="#191919" text-anchor="middle">subtract the filter's delay</text>
+<text x="24" y="346" font-size="13.5" fill="#191919" text-anchor="start">The time in the queue differs from row to row. It can be several milliseconds, and the file does not show it.</text>
+<text x="24" y="370" font-size="13.5" fill="#191919" text-anchor="start">A stream that can only be stamped in the program carries the label “arrival”. Its rows are not placed on the timeline.</text>
+</svg>

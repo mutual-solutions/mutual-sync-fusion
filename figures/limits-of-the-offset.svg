@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="The limits of one exchange. The upper limit is lowest at the send stamp and rises to both sides. The lower limit is highest at the receive stamp and falls to both sides. The true offset lies between them. At a row the two limits are HI and LO, the time takes the midpoint E, and the gap reaches from the midpoint to both." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>The limits of one exchange. The upper limit is lowest at the send stamp and rises to both sides. The lower limit is highest at the receive stamp and falls to both sides. The true offset lies between them. At a row the two limits are HI and LO, the time takes the midpoint E, and the gap reaches from the midpoint to both.</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="tail" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M10 0L0 5L10 10z" fill="context-stroke"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" fill="#191919" text-anchor="start" font-weight="600">What is proved: the true offset lies between the two lines</text>
+<text x="24" y="51" font-size="13" fill="#5f5f5f" text-anchor="start">Upwards: how far the leader's clock is ahead of the follower's clock (the offset)</text>
+<path d="M64 132.3L300 196L858 45.3V393.2L372 262L64 345.2z" fill="#e9f2fd" stroke="#e9f2fd" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 132.3L300 196L858 45.3" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64 345.2L372 262L858 393.2" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64.0 237.0L70.0 237.1L76.0 237.2L82.0 237.3L88.0 237.3L94.0 237.4L100.0 237.5L106.0 237.5L112.0 237.6L118.0 237.7L124.0 237.7L130.0 237.7L136.0 237.8L142.0 237.8L148.0 237.8L154.0 237.8L160.0 237.8L166.0 237.7L172.0 237.7L178.0 237.6L184.0 237.6L190.0 237.5L196.0 237.4L202.0 237.3L208.0 237.2L214.0 237.0L220.0 236.9L226.0 236.7L232.0 236.5L238.0 236.3L244.0 236.1L250.0 235.9L256.0 235.7L262.0 235.4L268.0 235.1L274.0 234.9L280.0 234.6L286.0 234.3L292.0 234.0L298.0 233.7L304.0 233.3L310.0 233.0L316.0 232.7L322.0 232.3L328.0 231.9L334.0 231.6L340.0 231.2L346.0 230.8L352.0 230.5L358.0 230.1L364.0 229.7L370.0 229.4L376.0 229.0L382.0 228.6L388.0 228.3L394.0 227.9L400.0 227.6L406.0 227.2L412.0 226.9L418.0 226.6L424.0 226.2L430.0 225.9L436.0 225.7L442.0 225.4L448.0 225.1L454.0 224.9L460.0 224.6L466.0 224.4L472.0 224.2L478.0 224.0L484.0 223.9L490.0 223.7L496.0 223.6L502.0 223.5L508.0 223.4L514.0 223.4L520.0 223.3L526.0 223.3L532.0 223.3L538.0 223.3L544.0 223.4L550.0 223.4L556.0 223.5L562.0 223.6L568.0 223.8L574.0 223.9L580.0 224.1L586.0 224.3L592.0 224.5L598.0 224.8L604.0 225.0L610.0 225.3L616.0 225.6L622.0 225.9L628.0 226.2L634.0 226.6L640.0 226.9L646.0 227.3L652.0 227.7L658.0 228.1L664.0 228.5L670.0 228.9L676.0 229.3L682.0 229.8L688.0 230.2L694.0 230.7L700.0 231.1L706.0 231.6L712.0 232.0L718.0 232.5L724.0 233.0L730.0 233.4L736.0 233.9L742.0 234.4L748.0 234.8L754.0 235.3L760.0 235.7L766.0 236.1L772.0 236.6L778.0 237.0L784.0 237.4L790.0 237.8L796.0 238.2L802.0 238.6L808.0 238.9L814.0 239.3L820.0 239.6L826.0 240.0L832.0 240.3L838.0 240.6L844.0 240.8L850.0 241.1L856.0 241.3" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="262" font-size="13" fill="#191919" text-anchor="start">the true offset (unknown)</text>
+<path d="M300 196L300 392" fill="none" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M372 262L372 392" fill="none" stroke="#bdbdbd" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="300" cy="196" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="372" cy="262" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="300" y="162" font-size="13" fill="#191919" text-anchor="middle">at most l_recv − f_send</text>
+<text x="384" y="326" font-size="13" fill="#191919" text-anchor="start">at least l_send − f_recv</text>
+<path d="M64 392L858 392" fill="none" stroke="#9a9a9a" stroke-width="1.4" stroke-linecap="round" marker-end="url(#head)"/>
+<text x="300" y="412" font-size="12.5" fill="#5f5f5f" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">f_send</text>
+<text x="372" y="412" font-size="12.5" fill="#5f5f5f" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">f_recv</text>
+<text x="700" y="412" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">the row</text>
+<text x="858" y="412" font-size="13" fill="#5f5f5f" text-anchor="end">the follower's clock</text>
+<path d="M700 88L700 392" fill="none" stroke="#191919" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M700 96L700 211.28" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#tail)"/>
+<path d="M700 227.28L700 342.56" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linecap="round" marker-end="url(#head)" marker-start="url(#tail)"/>
+<circle cx="700" cy="88" r="5.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="714" y="106" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">HI</text>
+<circle cx="700" cy="219.28" r="5.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="714" y="205.28" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">E, the midpoint</text>
+<circle cx="700" cy="350.56" r="5.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="714" y="342.56" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">LO</text>
+<text x="714" y="222.28" font-size="13" fill="#191919" text-anchor="start">written to the file</text>
+<text x="688" y="158.64" font-size="13.5" fill="#191919" text-anchor="end">gap</text>
+<text x="688" y="289.92" font-size="13.5" fill="#191919" text-anchor="end">gap</text>
+<text x="24" y="448" font-size="13" fill="#5f5f5f" text-anchor="start">The slopes are exaggerated. With an allowance of 42, each line changes by 0.042 ms per second.</text>
+</svg>

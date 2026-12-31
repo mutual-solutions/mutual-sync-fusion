@@ -1,0 +1,1243 @@
+{
+ "standard": "mutual Sync and mutual Fusion",
+ "version": "0.1",
+ "about": "Test vectors for the arithmetic of mutual Sync. All times are whole nanoseconds, and allowance_ppm is in parts per million. An exchange is [f_send, l_recv, l_send, f_recv]. For each vector a conforming program returns exactly the expected leader_ns, gap_ns and mark. Where a vector has clock_run and exchange_clock_runs, the row belongs to that run of the clock, and only the exchanges of the same run count (rules S2 and S16). Where a vector has fine_offset_ns, the expected result also states which estimate must be used: fine or middle (rule S18). Where a vector has instant, this is the instant that the row's stream names; without it, the instant is a measured one (rule S3). An own_ns of null means a row without an own figure (rule S6).",
+ "vectors": [
+  {
+   "name": "worked-example",
+   "note": "The worked example: one exchange, and an image one second later.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 242015,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "worked-example-own-figure",
+   "note": "The same row in a stream whose own figure is 0.08 ms.",
+   "allowance_ppm": 42,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 322018,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "between-two-exchanges",
+   "note": "A row between two exchanges: the lowest upper end and the highest lower end are kept.",
+   "allowance_ppm": 42,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     12000000000,
+     27000250060,
+     27000350060,
+     12000450000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000675050,
+    "gap_ns": 296990,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "order-of-list-does-not-matter",
+   "note": "The same two exchanges in the other order give the same row.",
+   "allowance_ppm": 42,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     12000000000,
+     27000250060,
+     27000350060,
+     12000450000
+    ],
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000675050,
+    "gap_ns": 296990,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "row-before-first-exchange",
+   "note": "A row stamped half a second before the first exchange.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 9500000000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 24500099987,
+    "gap_ns": 221015,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "row-inside-an-exchange",
+   "note": "A row stamped between f_send and f_recv of the exchange.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 10000300000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 25000400000,
+    "gap_ns": 200014,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "old-exchange-goes-outside",
+   "note": "Thirty seconds after the only exchange, the gap is larger than the bar.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 40000000000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 55000100013,
+    "gap_ns": 1459989,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "gap-equal-to-bar-is-inside",
+   "note": "The mark is inside when the gap equals the bar exactly.",
+   "allowance_ppm": 42,
+   "own_ns": 757954,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700013,
+    "gap_ns": 1000000,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "gap-one-over-bar-is-outside",
+   "note": "The gap is one nanosecond larger than the bar, and the mark is outside.",
+   "allowance_ppm": 42,
+   "own_ns": 757955,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700013,
+    "gap_ns": 1000001,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "no-exchange-is-unknown",
+   "note": "Without an exchange there is no leader time.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000000000,
+   "exchanges": [],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "contradiction-is-unknown",
+   "note": "Two exchanges whose limits cannot both be true: a condition was violated.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000000000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     10500000000,
+     25505300000,
+     25505500000,
+     10500600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-behind-follower",
+   "note": "The leader was switched on later, so the offset is negative.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 90000000001,
+   "exchanges": [
+    [
+     89000000000,
+     4000180001,
+     4000230001,
+     89000409998
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 5000000012,
+    "gap_ns": 221992,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "negative-middle-rounds-down",
+   "note": "The sum of the two ends is negative and odd: the midpoint is rounded down, not towards zero.",
+   "allowance_ppm": 0,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 50000,
+   "exchanges": [
+    [
+     50000,
+     40001,
+     40000,
+     50002
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 39999,
+    "gap_ns": 4,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "leader-speaks-first",
+   "note": "The leader's message comes first and the follower answers. The same arithmetic applies.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 20500000000,
+   "exchanges": [
+    [
+     20000150000,
+     35000200010,
+     35000000010,
+     20000060000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 35499995008,
+    "gap_ns": 75997,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "slow-answer-and-quick-one",
+   "note": "The answer of one exchange was delayed by 5 ms, so its lower end is a loose bound. The lower end comes from the quick exchange, the upper end from the slow one.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     11000000000,
+     26000300050,
+     26000500050,
+     11005600000
+    ],
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000679037,
+    "gap_ns": 221040,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "zero-allowance",
+   "note": "An allowance of zero still adds the two units for rounding.",
+   "allowance_ppm": 0,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700000,
+    "gap_ns": 200002,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "largest-allowance-large-times",
+   "note": "The largest allowance and stamps near the upper limit of version 0.1.",
+   "allowance_ppm": 1000,
+   "own_ns": 2000000,
+   "bar_ns": 1000000,
+   "device_ns": 4500000000000000,
+   "exchanges": [
+    [
+     4499999000000000,
+     3499999000400000,
+     3499999000450000,
+     4499999000900000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 3499999999975450,
+    "gap_ns": 3426552,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "fine-estimate-inside",
+   "note": "An estimate from a finer method that lies inside the interval is used.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 15000180000,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000780000,
+    "gap_ns": 322002,
+    "mark": "inside",
+    "estimate": "fine"
+   }
+  },
+  {
+   "name": "fine-estimate-outside",
+   "note": "A finer estimate outside the interval is discarded, and the midpoint is used.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 15000900000,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 242015,
+    "mark": "inside",
+    "estimate": "middle"
+   }
+  },
+  {
+   "name": "fine-estimate-at-the-end",
+   "note": "A finer estimate exactly at the upper end is still inside.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 15000342027,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000942027,
+    "gap_ns": 484029,
+    "mark": "inside",
+    "estimate": "fine"
+   }
+  },
+  {
+   "name": "leader-row",
+   "note": "A row of the leader: the leader time is the device time, and the gap is the own figure.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": 26000000000,
+    "gap_ns": 80000,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "leader-row-large-own-figure",
+   "note": "A stream of the leader whose own figure is larger than the bar is marked outside.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 3000000,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": 26000000000,
+    "gap_ns": 3000000,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "allowance-over-limit-is-unknown",
+   "note": "An allowance above 1000 parts per million is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 1001,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "time-over-limit-is-unknown",
+   "note": "A time of 2**52 ns or more is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 4503599627370496,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "negative-stamp-is-unknown",
+   "note": "A negative stamp is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     -1,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "own-figure-over-limit-is-unknown",
+   "note": "An own figure of 2**32 ns or more is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 4294967296,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "one-stamp-over-limit-spoils-the-run",
+   "note": "Two exchanges, and one stamp of the second is outside the limits: the row is unknown. The exchange is not left out.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     12000000000,
+     4503599627370496,
+     27000350060,
+     12000450000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "largest-values-inside-the-limits",
+   "note": "The largest device time, own figure and allowance that version 0.1 allows. The row is computed, not marked unknown.",
+   "allowance_ppm": 1000,
+   "own_ns": 4294967295,
+   "bar_ns": 1000000,
+   "device_ns": 4503599627370495,
+   "exchanges": [
+    [
+     4503597627370496,
+     4503599626970496,
+     4503599627370495,
+     4503597628370496
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 4503601626670994,
+    "gap_ns": 4301561765,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "bar-zero-leader-row",
+   "note": "A bar of 0 and a gap of 0: the mark is inside, because the gap is not larger than the bar.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 0,
+   "bar_ns": 0,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": 26000000000,
+    "gap_ns": 0,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "bar-zero-follower-row",
+   "note": "A bar of 0 is allowed. The row is computed as usual and marked outside.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 0,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 242015,
+    "mark": "outside"
+   }
+  },
+  {
+   "name": "negative-device-time-is-unknown",
+   "note": "A device time below 0 is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": -1,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "negative-bar-is-unknown",
+   "note": "A bar below 0 is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": -1,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-time-over-limit-is-unknown",
+   "note": "The limits hold for rows of the leader too: a row with a device time of 2**52 ns is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 4503599627370496,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-time-below-zero",
+   "note": "A row that lies within its gap of the start of the leader's clock: the leader time is below 0. This is not an error, and the row keeps its mark.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 999700000,
+   "exchanges": [
+    [
+     1000000000,
+     300000,
+     500000,
+     1000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": -200013,
+    "gap_ns": 200027,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "other-run-only-is-unknown",
+   "note": "The follower has restarted (run 1). The only confirmed exchange is of run 0, so it does not count: the row is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 500000000,
+   "clock_run": 1,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "exchange_clock_runs": [
+    0
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "own-run-only-is-used",
+   "note": "The same row with one exchange of run 0 and one of run 1: only the one of run 1 is used. A program that used both would find a contradiction.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 500000000,
+   "clock_run": 1,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     400000000,
+     60400300000,
+     60400500000,
+     400600000
+    ]
+   ],
+   "exchange_clock_runs": [
+    0,
+    1
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 60500100013,
+    "gap_ns": 204189,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "fine-estimate-at-the-lower-end",
+   "note": "A finer estimate exactly at the lower end is still inside the interval, and is used.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 14999857998,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000457998,
+    "gap_ns": 484029,
+    "mark": "inside",
+    "estimate": "fine"
+   }
+  },
+  {
+   "name": "fine-estimate-one-below-the-lower-end",
+   "note": "A finer estimate one nanosecond below the lower end is discarded, and the midpoint is used.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 14999857997,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 242015,
+    "mark": "inside",
+    "estimate": "middle"
+   }
+  },
+  {
+   "name": "fine-estimate-one-above-the-upper-end",
+   "note": "A finer estimate one nanosecond above the upper end is discarded, and the midpoint is used.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "fine_offset_ns": 15000342028,
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000700012,
+    "gap_ns": 242015,
+    "mark": "inside",
+    "estimate": "middle"
+   }
+  },
+  {
+   "name": "ends-meet-in-one-point",
+   "note": "Two exchanges whose lower and upper end are the same number. This is no contradiction: a row is written, and its gap is the own figure alone.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     11000600000,
+     26000942029,
+     26000942029,
+     11000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000942027,
+    "gap_ns": 0,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "ends-one-nanosecond-apart",
+   "note": "The two ends lie 1 ns apart. The midpoint is rounded down to the lower end, and half the width is rounded up to 1 ns.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     11000600000,
+     26000942028,
+     26000942028,
+     11000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 26000942026,
+    "gap_ns": 1,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "ends-cross-by-one-nanosecond-is-unknown",
+   "note": "The lower end is 1 ns above the upper end: the exchanges contradict each other, and the row is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ],
+    [
+     11000600000,
+     26000942030,
+     26000942030,
+     11000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "arrival-instant-is-unknown",
+   "note": "The row of the worked example in a stream whose instant is \"arrival\": the mark is unknown, regardless of the exchanges (rule S3).",
+   "instant": "arrival",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "packet-instant-leader-row-is-unknown",
+   "note": "The rule holds for the leader too: a row of a stream whose instant is \"packet\" is unknown (rule S3).",
+   "role": "leader",
+   "instant": "packet",
+   "allowance_ppm": 0,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "no-own-figure-is-unknown",
+   "note": "The row of the worked example without an own figure (own_ns is null): a filled-in time for which the device does not guarantee a figure. The mark is unknown (rule S6).",
+   "allowance_ppm": 42,
+   "own_ns": null,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "negative-allowance-is-unknown",
+   "note": "An allowance below 0 is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": -1,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "negative-own-figure-is-unknown",
+   "note": "An own figure below 0 is outside the limits of version 0.1: the mark is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": -1,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     25000300000,
+     25000500000,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "l-send-over-limit-is-unknown",
+   "note": "The limits hold for each of the four stamps. Here the leader's clock reaches 2**52 ns between its two stamps. The stamps are consistent with each other. The row is nevertheless unknown, because the send stamp is outside the limits.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 11000600000,
+   "exchanges": [
+    [
+     10000000000,
+     4503599627170496,
+     4503599627370496,
+     10000600000
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "f-recv-over-limit-is-unknown",
+   "note": "Here the follower's clock reaches 2**52 ns before the answer arrives: the receive stamp is outside the limits, and the row is unknown.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 4503599627370495,
+   "exchanges": [
+    [
+     4503599626770496,
+     25000300000,
+     25000500000,
+     4503599627370496
+    ]
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-own-figure-over-limit-is-unknown",
+   "note": "A row of the leader with an own figure of 2**32 ns is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 4294967296,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-negative-own-figure-is-unknown",
+   "note": "A row of the leader with an own figure below 0 is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": -1,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-negative-time-is-unknown",
+   "note": "A row of the leader with a device time below 0 is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": -1,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-negative-bar-is-unknown",
+   "note": "A row of the leader in a session whose bar is below 0 is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": 80000,
+   "bar_ns": -1,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  },
+  {
+   "name": "leader-row-does-not-use-the-allowance",
+   "note": "A row of the leader, given with an allowance of 1001, which is outside the limits. The leader has no allowance, so none is checked: the row is written as usual.",
+   "role": "leader",
+   "allowance_ppm": 1001,
+   "own_ns": 80000,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": 26000000000,
+    "gap_ns": 80000,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "stamp-over-limit-in-another-run-does-not-count",
+   "note": "A row of run 1. The exchange of run 0 has two stamps outside the limits. Exchanges of another run are not considered, so the row is the same as in vector 36.",
+   "allowance_ppm": 42,
+   "own_ns": 0,
+   "bar_ns": 1000000,
+   "device_ns": 500000000,
+   "clock_run": 1,
+   "exchanges": [
+    [
+     10000000000,
+     4503599627370496,
+     4503599627570496,
+     10000600000
+    ],
+    [
+     400000000,
+     60400300000,
+     60400500000,
+     400600000
+    ]
+   ],
+   "exchange_clock_runs": [
+    0,
+    1
+   ],
+   "role": "follower",
+   "expect": {
+    "leader_ns": 60500100013,
+    "gap_ns": 204189,
+    "mark": "inside"
+   }
+  },
+  {
+   "name": "leader-row-without-own-figure-is-unknown",
+   "note": "Rule S6 holds for the leader too: a row of the leader without an own figure (own_ns is null) is unknown.",
+   "role": "leader",
+   "allowance_ppm": 0,
+   "own_ns": null,
+   "bar_ns": 1000000,
+   "device_ns": 26000000000,
+   "exchanges": [],
+   "expect": {
+    "leader_ns": null,
+    "gap_ns": null,
+    "mark": "unknown"
+   }
+  }
+ ]
+}

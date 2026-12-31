@@ -1,0 +1,12 @@
+Every 20th model of every arm, trained and scored once more.
+base: 3 models trained once more, 84 entries compared, 0 differ
+split: 18 models trained once more, 504 entries compared, 0 differ
+holes: 36 models trained once more, 1008 entries compared, 0 differ
+calib: 23 models trained once more, 644 entries compared, 0 differ
+incomplete: 36 models trained once more, 1008 entries compared, 0 differ
+gap: 30 models trained once more, 840 entries compared, 0 differ
+delay: 21 models trained once more, 1392 entries compared, 0 differ
+blend: 6 models trained once more, 336 entries compared, 0 differ
+future: 12 models trained once more, 522 entries compared, 0 differ
+split_own: 18 models trained once more, 504 entries compared, 0 differ
+all arms: 203 models, 6842 entries compared, 0 differ
