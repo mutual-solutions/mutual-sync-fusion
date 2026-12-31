@@ -64,7 +64,7 @@ The XDF format, which laboratories use to record brain signals together with oth
 
 ## MCAP
 
-The session file is an MCAP file that follows the rules of [F8](record.md#f8-one-open-file). A reader that knows MCAP and nothing of this standard should be able to list and read every stream. This has been tried with the reader of the reference package and with one more that was written separately, but not yet with the tools of the MCAP project ([the files of the proof](proof.md#the-files-and-how-to-run-them-again)).
+The session file is an MCAP file that follows the rules of [F8](record.md#f8-one-open-file). A reader that knows MCAP and nothing of this standard should be able to list and read every stream. This has been tried with the reader of the reference package, with one more that was written separately, and with the command line tool of the MCAP project ([the files of the proof](proof.md#the-files-and-how-to-run-them-again)).
 
 ## age
 

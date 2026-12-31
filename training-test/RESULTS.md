@@ -26,7 +26,7 @@ Both parts are simulations. They contain no real recording and no device of any 
 
 **The demonstrations.** A program that knows the correct movement performs the task 250 times at each of the three speeds. Of these demonstrations, 200 are for training, and 50 are held out so that a model can be scored on examples that it has never seen. A demonstration lasts about a second. Two simulated devices record it: a camera with 30 images per second, and a device on the hand with 200 rows per second.
 
-**What is compared.** The task, the kind of model and the way of training are always the same. Only the recordings differ:
+**What is compared.** The task, the kind of model and the way of training are always the same. Except for the rules U6 and U8, which are described below, only the recordings differ:
 
 - *Perfect recordings.*
 - *Recordings with a fault.* One fault is introduced on purpose, as a recorder or a reader without the rule would have left it. For example, the clocks of the two devices are 20 ms apart, and this was not noticed.

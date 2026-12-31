@@ -179,7 +179,7 @@ When an owner passes on an encrypted session, the copy is encrypted for a recipi
 
 ## Where the private key lives
 
-The lock is as strong as the place where the private key is kept. It can be a file, a hardware token or a key service:
+The lock is as strong as the place where the private key is kept. This place can be a file, a hardware token or a key service:
 
 | The private key is | Who can decrypt | If the computer is stolen or broken into |
 |---|---|---|

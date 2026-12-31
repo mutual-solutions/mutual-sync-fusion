@@ -1,4 +1,4 @@
-.MUTUAL_SYNC_Store
+.DS_Store
 __pycache__/
 *.pyc
 # The benchmark's data file, and the replay that is made from it, are not part of this repository.

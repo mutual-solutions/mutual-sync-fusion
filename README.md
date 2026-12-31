@@ -15,7 +15,7 @@ An open standard. Version 0.1, by [mutual](https://mutual.solutions), a maker of
 
 Robots can learn from recordings of people at work, filmed by a head camera while sensors on the hands measure motion. Such recordings can contain errors that are hard to detect:
 
-- **Time.** Every device has its own clock. Two ordinary clocks can drift 20 ms apart in about eight minutes. The images and the hand motion then no longer match, and a model trained on such recordings performs worse.
+- **Time.** Every device has its own clock. Two ordinary clocks can drift 20 ms apart in about eight minutes. The images and the hand motion then no longer match, and a model trained on such recordings can perform worse.
 - **Calibration.** Depth and motion are computed from the exact lenses and camera positions of one unit. If those values are missing or wrong, the results are wrong too, and the error looks like part of the scene. A camera turned by 1 degree puts a hand 60 cm away about 1 cm beside its place. If that happens to one of two stereo cameras that sit 6 cm apart, the computed depth of the hand can be about 10 cm wrong.
 - **Data quality.** A sensor can lose readings, and a camera can filter its images before it stores them. A recording can also be delivered twice. All of this is hard to detect later unless it was documented.
 
@@ -63,4 +63,4 @@ This is a first version, and it will change. If you find a mistake, or a rule th
 
 ## Licence
 
-Texts and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Programs, results and the sample: MIT ([`tools/LICENSE`](tools/LICENSE), [`reference/LICENSE`](reference/LICENSE), [`training-test/LICENSE`](training-test/LICENSE)). © 2026 mutual.
+Texts and figures: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Programs, results and the sample: MIT ([`tools/LICENSE`](tools/LICENSE), [`reference/LICENSE`](reference/LICENSE), [`training-test/LICENSE`](training-test/LICENSE)). © 2026 [mutual.solutions](https://mutual.solutions).

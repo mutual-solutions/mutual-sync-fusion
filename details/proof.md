@@ -218,7 +218,7 @@ python3 test_fusion.py
 
 The third line prints `PASS` 25 times: for the 23 checks, and for two more that compare the file with the ground truth for its clocks. The last line runs the rest of what is listed above for the sample: the faults introduced deliberately, the modified copies, and the small cases for the rule of [S12](time.md#s12-only-confirmed-exchanges-count) that decides which exchanges count. It works in a temporary folder of its own.
 
-The sample has no images and no lock. [`test_fusion.py`](../reference/test_fusion.py) makes copies with synthetic images and sound. The session file of the sample has been read by the programs of the package, and by the second checker, which has an MCAP reader of its own. It has not yet been opened with the tools of the MCAP project.
+The sample has no images and no lock. [`test_fusion.py`](../reference/test_fusion.py) makes copies with synthetic images and sound. The session file of the sample has been read by the programs of the package, by the second checker, which has an MCAP reader of its own, and by the command line tool of the MCAP project, `mcap` 0.4.0. That tool found no error in the file, and it read the same 8,691 messages and five attachments. The file has not yet been opened with a viewer.
 
 ## The test vectors
 

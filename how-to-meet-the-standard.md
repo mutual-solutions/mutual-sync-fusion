@@ -56,7 +56,7 @@ You need Python 3.9 or later and nothing else. The program takes ten seconds:
 python3 tools/kit.py try
 ```
 
-It acts as two devices on your computer, a leader and a left hand. They exchange real messages and write the files that real devices would write. The clocks and the sensors are simulated: the clock of the hand started about 5 seconds earlier than the other one and runs slightly fast, and each device writes rows at a steady rate, with a number and a time but without a reading. The kit then prints a report card with a line for every rule that files can show. These are some of its lines (the numbers differ slightly each time). The *gap* in them is the bound on the error of a time, and `inside` means that this bound is at most 1 ms:
+It acts as two devices on your computer, a leader and a left hand. They exchange real messages and write the files that real devices would write. The sensors and the clock of the hand are simulated: this clock started about 5 seconds earlier than that of the leader and runs slightly fast, and each device writes rows at a steady rate, with a number and a time but without a reading. The kit then prints a report card with a line for every rule that files can show. These are some of its lines (the numbers differ slightly each time). The *gap* in them is the bound on the error of a time, and `inside` means that this bound is at most 1 ms:
 
 ```
     ok    S12  Confirmed exchanges  21 of 21
@@ -308,7 +308,7 @@ In step 3.1 you run a program that is ready. In steps 3.2 and 3.3 you build what
 python3 reference/fuse.py session-1 session.mcap
 ```
 
-The converter computes for every row its time on the timeline, its gap and its mark: `inside`, `outside` or `unknown`. It then writes one open file, which free programs that support the MCAP format can read. We have so far read our files with two readers of our own, and not yet with the tools of the MCAP project. You may write a converter of your own in any language: [`reference/mutual_sync.py`](reference/mutual_sync.py) and [`reference/mutual_sync.c`](reference/mutual_sync.c) contain the arithmetic, and [T1](details/tests.md#t1-test-vectors) shows whether yours is correct to the nanosecond.
+The converter computes for every row its time on the timeline, its gap and its mark: `inside`, `outside` or `unknown`. It then writes one open file, which free programs that support the MCAP format can read. We tested this with the command line tool of the MCAP project, `mcap` 0.4.0: `mcap info session.mcap` lists the streams of a file. You may write a converter of your own in any language: [`reference/mutual_sync.py`](reference/mutual_sync.py) and [`reference/mutual_sync.c`](reference/mutual_sync.c) contain the arithmetic, and [T1](details/tests.md#t1-test-vectors) shows whether yours is correct to the nanosecond.
 
 The converter and the kit read a whole session into memory. For a million rows the converter needs about 2 GB, and the kit about 3 GB. For very long recordings, write a converter that processes the session piece by piece.
 

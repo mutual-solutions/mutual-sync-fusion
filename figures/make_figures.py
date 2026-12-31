@@ -413,7 +413,7 @@ def overview() -> Figure:
     f.rect(STEM - 9, y - 11, 18, 16, PANEL, BODY, 3, 1.5)
     end = f.text(INSET, y, "The lock:", HEAD, WHITE, bold=True)
     f.text(end + 6, y, "encryption, from the device to the owner of the recordings", HEAD, BODY)
-    f.text(INSET, y + 32, "A lost or copied card cannot be read without the owner's private key", SMALL, GREY)
+    f.text(INSET, y + 32, "The recordings on a lost or copied card stay encrypted", SMALL, GREY)
     divider(f, y + 68)
 
     parts = [("mutual Sync", "the messages and the timeline"), ("mutual Fusion", "the file, and the lock")]

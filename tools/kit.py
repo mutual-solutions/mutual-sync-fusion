@@ -65,7 +65,7 @@ def whole(v) -> bool:
 
 
 def names_in(folder: str) -> List[str]:
-    """The names in a folder, except those that a computer leaves there while files are copied (.MUTUAL_SYNC_Store, ._motion.jsonl)."""
+    """The names in a folder, except those that a computer leaves there while files are copied (.DS_Store, ._motion.jsonl)."""
     return sorted(n for n in os.listdir(folder) if not n.startswith("."))
 
 
@@ -450,13 +450,13 @@ def rules_of_a_device(card: Card, dev: Device) -> bool:
     for name, found in gone.items():
         if found and not faults:
             seq, passed, _ = max(found, key=lambda x: x[1])
-            card.add(3, who, "F5", "Lost rows can be detected", "look", f"{name}: {ms(passed)} passed between seq {seq} and {seq + 1}. In all, about {sum(n for *_, n in found)} readings are missing, and nothing counts them",
+            card.add(3, who, "F5", "Lost rows", "look", f"{name}: {ms(passed)} passed between seq {seq} and {seq + 1}. In all, about {sum(n for *_, n in found)} readings are missing, and nothing counts them",
                      "If a sensor falls silent, `seq` skips the readings that were due. Count every reading that was due, not only those that came. The sensor may also have measured more slowly for a while.")
     if holes and not faults:
-        card.add(3, who, "F5", "Lost rows can be detected", "look", "seq rises in every stream, and shows what was lost: " + "; ".join(holes),
+        card.add(3, who, "F5", "Lost rows", "look", "seq rises in every stream, and shows what was lost: " + "; ".join(holes),
                  "A loss that shows is allowed. If you do not know the reason, look for a full queue, a slow card or a cable.")
     elif faults or not any(gone.values()):
-        card.rule(3, who, "F5", "Lost rows can be detected", faults, "seq rises in every stream, and nothing was lost between its first and its last row",
+        card.rule(3, who, "F5", "Lost rows", faults, "seq rises in every stream, and nothing was lost between its first and its last row",
                   "Use a counter that is wide enough (64 bits), raise `clock_run` if the device restarts, and write the rows in the order in which they were measured.")
     check_calibration(card, dev, who, streams)
     faults = [f"`device` has no {k}" for k in lacks if k in ("maker", "model", "serial", "software")]
