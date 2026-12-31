@@ -13,4 +13,8 @@ Two licences hold in this repository.
    three also names the programs by others that a part of the training test
    follows, and their licences.
 
+One file has its own licence. figures/glyphs.json holds letter outlines from the
+typeface Pretendard:
+SIL Open Font License 1.1, figures/glyphs-license.txt.
+
 If a README in one of these folders says more about its files, that counts.
